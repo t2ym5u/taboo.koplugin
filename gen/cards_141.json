@@ -51,7 +51,7 @@
 {"word":"Multinationale","forbidden":["Entreprise","Plusieurs","Pays","Grande","Globale"],"theme":"société","difficulty":"easy"},
 {"word":"Startup","forbidden":["Jeune","Entreprise","Innovation","Croître","Investisseurs"],"theme":"société","difficulty":"easy"},
 {"word":"Capital-Risque","forbidden":["Investir","Startup","Risqué","Retour","VC"],"theme":"société","difficulty":"hard"},
-{"word":"Économie de Partage","forbidden":["Partager","Ressources","Airbnb","Uber","Numérique"],"theme":"société","difficulty":"medium"},
+{"word":"Économie de Partage","forbidden":["Partager","Ressources","Location","Covoiturage","Numérique"],"theme":"société","difficulty":"medium"},
 {"word":"PIB par Habitant","forbidden":["Richesse","Moyenne","Population","Diviser","Indicateur"],"theme":"société","difficulty":"medium"},
 {"word":"Indice de Développement Humain","forbidden":["IDH","Éducation","Santé","Revenus","Mesurer"],"theme":"société","difficulty":"hard"},
 {"word":"Commerce Équitable","forbidden":["Producteurs","Juste","Prix","Sud","Certifié"],"theme":"société","difficulty":"easy"},

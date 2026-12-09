@@ -37,8 +37,6 @@
 {"word":"Grande Roue","forbidden":["Tourner","Haut","Vue","Fête","Foraine"],"theme":"fun","difficulty":"easy"},
 {"word":"Montagne Russe","forbidden":["Descente","Peur","Vitesse","Parc","Crier"],"theme":"fun","difficulty":"easy"},
 {"word":"Parc d'Attractions","forbidden":["Rides","Famille","Manèges","Parc","Distraction"],"theme":"fun","difficulty":"easy"},
-{"word":"Disneyland","forbidden":["Paris","Mickey","Manèges","Enfants","Château"],"theme":"fun","difficulty":"easy"},
-{"word":"Astérix","forbidden":["Gaulois","Parc","Idéfix","Obélix","Normandie"],"theme":"fun","difficulty":"easy"},
 {"word":"Puy du Fou","forbidden":["Vendée","Spectacle","Historique","Nocturne","Cinéscénie"],"theme":"fun","difficulty":"medium"},
 {"word":"Futuroscope","forbidden":["Poitiers","Technologie","Films","Simulateurs","Futur"],"theme":"fun","difficulty":"medium"},
 {"word":"Bowling Night","forbidden":["Quilles","Nuit","Amis","Bière","Soirée"],"theme":"fun","difficulty":"easy"},

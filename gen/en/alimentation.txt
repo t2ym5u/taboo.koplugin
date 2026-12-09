@@ -38,7 +38,7 @@ Cereal|Breakfast|Bowl|Milk|Cornflakes|Box|medium
 Sandwich|Bread|Lunch|Filling|Slices|Ham|easy
 Hot dog|Sausage|Bun|Mustard|Ketchup|Frankfurter|easy
 French fries|Potato|Chips|Ketchup|Fried|Salt|easy
-Doughnut|Hole|Sugar|Glazed|Fried|Homer Simpson|easy
+Doughnut|Hole|Sugar|Glazed|Fried|Ring|easy
 Cupcake|Frosting|Small|Icing|Muffin|Sprinkles|medium
 Birthday cake|Candles|Party|Blow|Wish|Slice|easy
 Cookie|Biscuit|Chocolate chips|Jar|Bake|Milk|easy
@@ -52,7 +52,7 @@ Sausage|Meat|Pork|Banger|Grill|Hot dog|medium
 Bacon|Pig|Pork|Rashers|Breakfast|Crispy|easy
 Roast dinner|Sunday|Gravy|Potatoes|Yorkshire pudding|Meat|medium
 Full English breakfast|Bacon|Eggs|Beans|Sausage|Fry-up|medium
-Baked beans|Tomato|Tin|Toast|Heinz|Haricot|medium
+Baked beans|Tomato|Tin|Toast|Breakfast|Haricot|medium
 Shepherd's pie|Lamb|Mince|Mashed potato|Oven|British|hard
 Bangers and mash|Sausages|Potato|Gravy|British|Onion|medium
 Yorkshire pudding|Batter|Roast|Gravy|Sunday|Rise|medium
@@ -79,10 +79,10 @@ Guacamole|Avocado|Mexican|Dip|Green|Lime|hard
 Chili con carne|Beans|Spicy|Mince|Mexican|Pepper|medium
 Croissant|French|Pastry|Butter|Breakfast|Crescent|medium
 Baguette|French|Bread|Long|Stick|Crust|medium
-Crêpe|Thin|Pancake|French|Nutella|Brittany|medium
+Crêpe|Thin|Pancake|French|Batter|Brittany|medium
 Fondue|Cheese|Swiss|Melted|Fork|Dip|medium
 Paella|Spain|Rice|Saffron|Seafood|Pan|medium
-Lasagne|Layers|Pasta|Garfield|Béchamel|Italian|easy
+Lasagne|Layers|Pasta|Oven|Béchamel|Italian|easy
 Risotto|Rice|Creamy|Italian|Stir|Parmesan|hard
 Pesto|Basil|Pine nuts|Green|Genoa|Sauce|hard
 Tiramisu|Coffee|Mascarpone|Italian|Dessert|Ladyfingers|hard
@@ -169,7 +169,7 @@ Date|Palm|Sweet|Dried|Desert|Stone|hard
 Olive|Oil|Green|Black|Mediterranean|Martini|medium
 Cucumber|Green|Salad|Long|Pickle|Cool|medium
 Lettuce|Salad|Green|Leaves|Iceberg|Rabbit|medium
-Spinach|Popeye|Green|Leaves|Iron|Strong|medium
+Spinach|Salad|Green|Leaves|Iron|Strong|medium
 Cabbage|Leaves|Green|Coleslaw|Round|Red|medium
 Brussels sprouts|Christmas|Green|Small|Hate|Cabbage|medium
 Peas|Green|Pod|Round|Mushy|Small|medium
@@ -189,13 +189,11 @@ Pistachio|Nut|Green|Shell|Ice cream|Iran|hard
 Sugar|Sweet|White|Cube|Cane|Tea|easy
 Flour|Bake|White|Wheat|Dough|Bag|easy
 Jam|Fruit|Toast|Spread|Jar|Strawberry|easy
-Marmite|Love|Hate|Yeast|Spread|Toast|hard
-Nutella|Chocolate|Hazelnut|Spread|Jar|Crêpe|medium
 Pickle|Gherkin|Vinegar|Jar|Green|Sour|medium
 Crisps|Potato|Packet|Salt|Crunchy|Snack|medium
 Sponge cake|Light|Victoria|Jam|Layers|Bake|medium
 Carrot cake|Cream cheese|Vegetable|Walnuts|Frosting|Spice|hard
-Gingerbread man|Biscuit|Run|Christmas|Spice|Shrek|medium
+Gingerbread man|Biscuit|Run|Christmas|Spice|Icing|medium
 Shortbread|Scottish|Butter|Biscuit|Crumbly|Tartan|hard
 Éclair|Pastry|Chocolate|Cream|Long|French|hard
 Macaron|French|Colourful|Almond|Ladurée|Sandwich|hard

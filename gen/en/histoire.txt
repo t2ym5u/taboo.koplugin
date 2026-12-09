@@ -33,7 +33,6 @@ Harriet Tubman|Underground Railroad|Slavery|Freedom|Escape|Conductor|hard
 Amelia Earhart|Pilot|Atlantic|Disappeared|Plane|Aviator|medium
 The Wright Brothers|First Flight|Plane|Kitty Hawk|Orville|Wilbur|medium
 Captain Cook|Explorer|Australia|Pacific|Endeavour|Navigator|hard
-Guy Fawkes|Gunpowder|Parliament|Bonfire Night|Fifth of November|Plot|medium
 Spartacus|Gladiator|Slave|Rebellion|Rome|I Am|hard
 Charlemagne|Franks|Emperor|Crowned|800|Holy Roman|hard
 Pharaoh|Egypt|King|Pyramid|Ancient|Tomb|easy
@@ -117,3 +116,4 @@ Sitting Bull|Sioux|Chief|Little Bighorn|Native American|Leader|hard
 Leif Erikson|Viking|Explorer|America|Norse|Longship|hard
 Queen Anne|Stuart|Great Britain|Union|Eighteenth Century|Monarch|hard
 Ancient Rome|Colosseum|Caesar|Gladiators|Empire|Latin|easy
+Domesday Book|William the Conqueror|1086|Survey|Census|England|hard

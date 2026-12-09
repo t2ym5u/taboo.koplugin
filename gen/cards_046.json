@@ -26,7 +26,7 @@
 {"word":"Endive","forbidden":["Blanc","Légume","Amère","Gratin","Salade"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Mâche","forbidden":["Salade","Douce","Verte","Petit","Hivernale"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Roquette","forbidden":["Salade","Amère","Italienne","Verte","Piquante"],"theme":"alimentation","difficulty":"medium"},
-{"word":"Épinard","forbidden":["Vert","Popeye","Légume","Blanchi","Vitamines"],"theme":"alimentation","difficulty":"easy"},
+{"word":"Épinard","forbidden":["Vert","Potager","Légume","Blanchi","Vitamines"],"theme":"alimentation","difficulty":"easy"},
 {"word":"Blette","forbidden":["Verte","Légume","Feuille","Blanchir","Côte"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Pak Choï","forbidden":["Asiatique","Légume","Vert","Blanc","Chou"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Poireau","forbidden":["Long","Blanc","Légume","Soupe","Purée"],"theme":"alimentation","difficulty":"easy"},

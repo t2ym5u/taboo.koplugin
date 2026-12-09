@@ -39,7 +39,7 @@ Hypothesis|Theory|Guess|Test|Science|Experiment|medium
 Big Bang|Universe|Beginning|Explosion|Expansion|Theory|medium
 Black Hole|Space|Gravity|Light|Hawking|Star|medium
 Galaxy|Stars|Milky Way|Spiral|Universe|Space|easy
-Milky Way|Galaxy|Stars|Chocolate|Bar|Spiral|medium
+Milky Way|Galaxy|Stars|Night|Arms|Spiral|medium
 Solar System|Sun|Planets|Orbit|Earth|Space|easy
 Sun|Star|Hot|Light|Day|Yellow|easy
 Mercury|Planet|Closest|Sun|Thermometer|Metal|medium
@@ -49,7 +49,7 @@ Jupiter|Planet|Largest|Gas|Red Spot|Fifth|easy
 Saturn|Rings|Planet|Gas|Sixth|Titan|easy
 Uranus|Planet|Seventh|Sideways|Ice|Blue|medium
 Neptune|Planet|Blue|Farthest|Sea|God|medium
-Pluto|Dwarf|Planet|Small|Far|Disney|medium
+Pluto|Dwarf|Planet|Small|Far|Icy|medium
 Comet|Tail|Ice|Space|Halley|Orbit|medium
 Meteor|Shooting Star|Space|Rock|Fall|Wish|medium
 Asteroid|Rock|Space|Belt|Dinosaurs|Collision|medium
@@ -96,5 +96,5 @@ Clone|Copy|Dolly|Sheep|Identical|Genetic|medium
 Bacteria|Germs|Small|Microscope|Infection|Cells|medium
 Virus|Infection|Sick|Germ|Spread|Computer|easy
 Mammal|Milk|Warm-blooded|Hair|Animal|Babies|medium
-Robert Oppenheimer|Atomic Bomb|Manhattan Project|Physicist|Los Alamos|Film|hard
+Robert Oppenheimer|Atomic Bomb|Manhattan Project|Physicist|Los Alamos|Scientist|hard
 Alexander Fleming|Penicillin|Mould|Antibiotic|Scottish|Discovery|hard

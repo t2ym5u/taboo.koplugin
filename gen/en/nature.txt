@@ -39,10 +39,10 @@ Island|Sea|Surrounded|Land|Castaway|Water|easy
 Desert|Sand|Hot|Dry|Camel|Sahara|easy
 Oasis|Desert|Water|Palm|Mirage|Green|hard
 Sand dune|Desert|Hill|Wind|Beach|Ripple|hard
-Jungle|Rainforest|Trees|Tarzan|Animals|Hot|medium
+Jungle|Rainforest|Trees|Monkeys|Animals|Hot|medium
 Rainforest|Amazon|Trees|Wet|Tropical|Jungle|medium
 Forest|Trees|Woods|Green|Leaves|Animals|easy
-Swamp|Mud|Wet|Shrek|Bog|Alligator|hard
+Swamp|Mud|Wet|Frogs|Bog|Alligator|hard
 Glacier|Ice|Melt|Slow|Mountain|River|hard
 Iceberg|Titanic|Glacier|Tip|Float|Arctic|medium
 Canyon|Grand|Deep|Arizona|Gorge|River|hard
@@ -106,7 +106,7 @@ Bay|Coast|Sea|Curve|Boats|Harbour|hard
 Stream|Small|River|Water|Brook|Flow|medium
 Bush|Plant|Small|Shrub|Hedge|Leaves|medium
 Hedge|Bush|Garden|Trim|Wall|Green|medium
-Vine|Grapes|Climb|Plant|Jungle|Tarzan|hard
+Vine|Grapes|Climb|Plant|Jungle|Swing|hard
 Earth|Planet|World|Soil|Ground|Home|medium
 Fossil|Dinosaur|Rock|Bones|Ancient|Dig|hard
 Crystal|Clear|Shine|Gem|Quartz|Rock|hard

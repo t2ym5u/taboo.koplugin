@@ -17,7 +17,6 @@
 {"word":"Beach Volley","forbidden":["Plage","Sable","Deux","Filet","Smash"],"theme":"sports","difficulty":"easy"},
 {"word":"Volley de Plage","forbidden":["Sable","Bikini","Smash","Brésil","Soleil"],"theme":"sports","difficulty":"easy"},
 {"word":"Handball de Plage","forbidden":["Sable","Main","Balle","Équipe","Petit"],"theme":"sports","difficulty":"medium"},
-{"word":"Ultimate Frisbee","forbidden":["Disque","Passe","Zone","Équipe","Sans Contact"],"theme":"sports","difficulty":"medium"},
 {"word":"Disc Golf","forbidden":["Disque","Panier","Lancer","Jeu","Golf"],"theme":"sports","difficulty":"medium"},
 {"word":"Padel","forbidden":["Raquette","Mur","Tennis","Espagnol","Partenaire"],"theme":"sports","difficulty":"medium"},
 {"word":"Pickleball","forbidden":["Raquette","Réseau","Petite","Américain","Court"],"theme":"sports","difficulty":"hard"},

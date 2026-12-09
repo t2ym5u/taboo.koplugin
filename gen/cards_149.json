@@ -49,5 +49,5 @@
 {"word":"Honoré de Balzac","forbidden":["Comédie","Humaine","Réalisme","Français","Père Goriot"],"theme":"arts","difficulty":"easy"},
 {"word":"Gustave Flaubert","forbidden":["Emma Bovary","Madame","Réalisme","Normandie","Perfection"],"theme":"arts","difficulty":"easy"},
 {"word":"Fiodor Dostoïevski","forbidden":["Crime","Châtiment","Idiot","Russe","Frères"],"theme":"arts","difficulty":"easy"},
-{"word":"Agatha Christie","forbidden":["Hercule Poirot","Miss Marple","Policier","Anglaise","Crime"],"theme":"arts","difficulty":"easy"}
+{"word":"Agatha Christie","forbidden":["Romancière","Mystère","Policier","Anglaise","Crime"],"theme":"arts","difficulty":"easy"}
 ]

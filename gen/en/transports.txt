@@ -5,7 +5,7 @@ Plane|Fly|Airport|Wings|Pilot|Sky|easy
 Helicopter|Blades|Fly|Rotor|Hover|Chopper|easy
 Bicycle|Pedal|Wheels|Ride|Bike|Chain|easy
 Motorbike|Two Wheels|Helmet|Ride|Engine|Fast|easy
-Scooter|Kick|Two Wheels|Ride|Vespa|Small|easy
+Scooter|Kick|Two Wheels|Ride|Moped|Small|easy
 Taxi|Cab|Fare|Yellow|Driver|Meter|easy
 Truck|Lorry|Big|Deliver|Driver|Goods|easy
 Tractor|Farm|Field|Plough|Farmer|Green|easy
@@ -22,7 +22,7 @@ Gondola|Venice|Boat|Canal|Gondolier|Italy|medium
 Hot Air Balloon|Basket|Float|Sky|Flame|Fly|easy
 Rocket|Space|Launch|Blast Off|NASA|Fuel|easy
 Space Shuttle|NASA|Orbit|Launch|Astronauts|Wings|medium
-Titanic|Ship|Iceberg|Sank|1912|Leonardo DiCaprio|easy
+Titanic|Ship|Iceberg|Sank|1912|Atlantic|easy
 Concorde|Supersonic|Plane|Fast|British|French|medium
 Apollo 11|Moon|Armstrong|Landing|NASA|1969|medium
 Orient Express|Train|Luxury|Paris|Istanbul|Agatha Christie|hard
@@ -31,7 +31,7 @@ Steam Train|Smoke|Coal|Choo-choo|Locomotive|Old|easy
 Tram|Rails|City|Electric|Street|Trolley|medium
 Underground|Tube|Subway|Train|Tunnel|Metro|easy
 Cable Car|Mountain|San Francisco|Ski|Wire|Hill|medium
-Monorail|Track|Single|Train|Elevated|Disney|hard
+Monorail|Track|Single|Train|Elevated|Theme park|hard
 Limousine|Long|Stretch|Chauffeur|Luxury|Wedding|medium
 Caravan|Holiday|Tow|Camping|Car|Trailer|medium
 Camper Van|Holiday|Bed|Road Trip|Camping|Drive|medium
@@ -72,13 +72,12 @@ Satnav|GPS|Directions|Car|Map|Voice|medium
 Map|Directions|Roads|Paper|Find|Atlas|easy
 Road Trip|Car|Drive|Holiday|Friends|Journey|easy
 Hitchhiking|Thumb|Ride|Road|Free|Stranger|medium
-Spaceship|Astronaut|Alien|Fly|Rocket|Star Trek|easy
+Spaceship|Astronaut|Alien|Fly|Rocket|Galaxy|easy
 Lunar Rover|Moon|Buggy|Drive|Apollo|NASA|hard
 Mars Rover|Red Planet|Robot|NASA|Explore|Curiosity|hard
 International Space Station|Orbit|Astronauts|ISS|NASA|Earth|medium
 Airship|Zeppelin|Blimp|Float|Hindenburg|Gas|hard
 Glider|No Engine|Fly|Wings|Silent|Air|hard
-Jet Ski|Water|Fast|Waves|Ride|Engine|medium
 Pedalo|Seaside|Boat|Lake|Holiday|Paddle|hard
 Hovercraft|Air|Cushion|Water|Land|Float|hard
 Dog Sled|Snow|Huskies|Alaska|Mush|Pull|medium
@@ -109,3 +108,4 @@ Sidecar|Motorbike|Passenger|Side|Attached|Three|hard
 Tow Truck|Breakdown|Pull|Hook|Broken|Car|medium
 Go-kart|Race|Small|Track|Engine|Fun|medium
 Snowmobile|Snow|Ice|Skis|Engine|Arctic|medium
+Canal Boat|Narrow|Locks|Slow|Holiday|Barge|medium

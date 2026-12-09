@@ -20,7 +20,7 @@ Buckingham Palace|London|Queen|King|Royal|Guards|easy
 Tower of London|Crown Jewels|Ravens|Beefeaters|Prison|Thames|medium
 Times Square|New York|Lights|New Year|Broadway|Billboards|easy
 Hollywood Sign|Los Angeles|Hills|Letters|White|Movies|easy
-Petra|Jordan|Rock|Carved|Rose|Indiana Jones|hard
+Petra|Jordan|Rock|Carved|Rose|Ancient|hard
 Angkor Wat|Cambodia|Temple|Jungle|Khmer|Ruins|hard
 Acropolis|Athens|Greece|Parthenon|Hill|Ancient|medium
 Alhambra|Granada|Spain|Moorish|Palace|Fortress|hard
@@ -141,9 +141,9 @@ Caribbean|Islands|Sea|Pirates|Jamaica|Beaches|easy
 Jamaica|Reggae|Caribbean|Island|Bob Marley|Bobsled|medium
 Cuba|Havana|Cigars|Caribbean|Island|Salsa|medium
 Siberia|Russia|Cold|Train|Frozen|Huge|hard
-Silicon Valley|California|Tech|Computers|Startups|Apple|medium
+Silicon Valley|California|Tech|Computers|Startups|Engineers|medium
 Central Park|New York|Manhattan|Green|Trees|Jogging|easy
-Empire State Building|New York|Skyscraper|King Kong|Tall|Manhattan|easy
+Empire State Building|New York|Skyscraper|Art Deco|Tall|Manhattan|easy
 Burj Khalifa|Dubai|Tallest|Building|Skyscraper|Emirates|medium
 Notre-Dame|Paris|Cathedral|Hunchback|Fire|Gothic|medium
 Mont Blanc|Alps|Highest|France|Italy|Mountain|hard

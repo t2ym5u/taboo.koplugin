@@ -54,7 +54,6 @@
 {"word":"Salers","forbidden":["Auvergne","Vache","Dur","Volcans","Race"],"theme":"alimentation","difficulty":"hard"},
 {"word":"Cantal","forbidden":["Auvergne","Pâte","Pressée","Non Cuite","Dur"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Mimolette","forbidden":["Nord","Orange","Ronde","Accolade","Croûte"],"theme":"alimentation","difficulty":"medium"},
-{"word":"Babybel","forbidden":["Cire","Rouge","Ronde","Petit","Fondant"],"theme":"alimentation","difficulty":"easy"},
 {"word":"Kiri","forbidden":["Tartiner","Crémeux","Carré","Portion","Fondant"],"theme":"alimentation","difficulty":"easy"},
 {"word":"Vache qui Rit","forbidden":["Triangle","Ronde","Boîte","Fondant","Portions"],"theme":"alimentation","difficulty":"easy"},
 {"word":"Philadelphia","forbidden":["Américain","Crème","Tartiner","Cheesecake","Base"],"theme":"alimentation","difficulty":"easy"},

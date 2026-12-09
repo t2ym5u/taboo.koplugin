@@ -15,7 +15,7 @@
 {"word":"Lean Startup","forbidden":["Méthode","Itérer","Entreprise","Rapide","Tester"],"theme":"société","difficulty":"hard"},
 {"word":"Pivot","forbidden":["Entreprise","Changer","Stratégie","Direction","Nouveau"],"theme":"société","difficulty":"hard"},
 {"word":"Disruption","forbidden":["Transformer","Marché","Innovation","Révolutionner","Nouveau"],"theme":"société","difficulty":"hard"},
-{"word":"Économie Collaborative","forbidden":["Partager","Peer-to-Peer","Uber","AirBnB","Ressources"],"theme":"société","difficulty":"hard"},
+{"word":"Économie Collaborative","forbidden":["Partager","Peer-to-Peer","Plateforme","Location","Ressources"],"theme":"société","difficulty":"hard"},
 {"word":"Économie Circulaire","forbidden":["Recycler","Réutiliser","Ressources","Déchets","Cycle"],"theme":"société","difficulty":"hard"},
 {"word":"PIB","forbidden":["Richesse","Mesurer","Pays","Indicateur","Croissance"],"theme":"société","difficulty":"medium"},
 {"word":"Inflation","forbidden":["Prix","Hausse","Monnaie","Pouvoir","Banque"],"theme":"société","difficulty":"medium"},

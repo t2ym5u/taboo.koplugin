@@ -51,7 +51,7 @@
 {"word":"Infrarouge","forbidden":["Chaleur","Invisible","Caméra","Thermique","Onde"],"theme":"sciences","difficulty":"medium"},
 {"word":"Ultraviolet","forbidden":["Peau","Soleil","Invisible","Bronzer","Onde"],"theme":"sciences","difficulty":"medium"},
 {"word":"Rayons X","forbidden":["Os","Radiographie","Médical","Pénétrant","Invisible"],"theme":"sciences","difficulty":"medium"},
-{"word":"Gamma","forbidden":["Rayonnement","Nucléaire","Danger","Radioactif","Hulk"],"theme":"sciences","difficulty":"medium"},
+{"word":"Gamma","forbidden":["Rayonnement","Nucléaire","Danger","Radioactif","Photon"],"theme":"sciences","difficulty":"medium"},
 {"word":"Onde Radio","forbidden":["Signal","Invisible","Long","Communication","Antenne"],"theme":"sciences","difficulty":"medium"},
 {"word":"Micro-Ondes","forbidden":["Cuisiner","Four","Courte","Onde","Réchauffer"],"theme":"sciences","difficulty":"medium"},
 {"word":"Laser","forbidden":["Lumière","Concentré","Coherent","Précis","Chirurgie"],"theme":"sciences","difficulty":"medium"},

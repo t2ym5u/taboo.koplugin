@@ -37,7 +37,7 @@ Sunburn|Red|Skin|Beach|Peeling|Sore|easy
 Broken Leg|Cast|Crutches|Fracture|Ski|Hospital|easy
 Bruise|Blue|Purple|Bump|Skin|Hit|easy
 Blister|Skin|Bubble|Shoes|Rub|Foot|medium
-Scar|Mark|Wound|Skin|Healed|Harry Potter|medium
+Scar|Mark|Wound|Skin|Healed|Cut|medium
 Hospital|Doctor|Nurse|Sick|Ambulance|Bed|easy
 Ambulance|Siren|Emergency|Hospital|Paramedic|Vehicle|easy
 Doctor|Medicine|Sick|Hospital|Stethoscope|Patient|easy
@@ -46,7 +46,7 @@ Surgeon|Operation|Hospital|Scalpel|Doctor|Theatre|medium
 Dentist|Teeth|Drill|Chair|Floss|Cavity|easy
 Stethoscope|Doctor|Heart|Listen|Chest|Ears|medium
 Bandage|Wrap|Wound|Cut|First Aid|White|easy
-Plaster|Cut|Stick|Wound|Band-Aid|Small|easy
+Plaster|Cut|Stick|Wound|Bandage|Small|easy
 Crutches|Broken Leg|Walk|Support|Armpits|Injury|medium
 Wheelchair|Wheels|Walk|Disabled|Sit|Push|easy
 Syringe|Needle|Injection|Vaccine|Doctor|Shot|medium

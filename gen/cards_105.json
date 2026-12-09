@@ -13,7 +13,7 @@
 {"word":"Valhalla","forbidden":["Paradis","Guerriers","Festoyer","Odin","Nordique"],"theme":"fun","difficulty":"medium"},
 {"word":"Yggdrasil","forbidden":["Arbre","Monde","Neuf","Racines","Nordique"],"theme":"fun","difficulty":"hard"},
 {"word":"Ragnarök","forbidden":["Fin","Monde","Dieux","Bataille","Nordique"],"theme":"fun","difficulty":"medium"},
-{"word":"Mjolnir","forbidden":["Marteau","Thor","Soulever","Digne","Nordique"],"theme":"fun","difficulty":"medium"},
+{"word":"Mjolnir","forbidden":["Marteau","Thor","Soulever","Tonnerre","Nordique"],"theme":"fun","difficulty":"medium"},
 {"word":"Gungnir","forbidden":["Lance","Odin","Jamais","Rater","Nordique"],"theme":"fun","difficulty":"hard"},
 {"word":"Drakkar","forbidden":["Bateau","Viking","Serpent","Naviguer","Nordique"],"theme":"fun","difficulty":"easy"},
 {"word":"Viking","forbidden":["Nordique","Pillard","Casque","Bateau","Barbe"],"theme":"fun","difficulty":"easy"},

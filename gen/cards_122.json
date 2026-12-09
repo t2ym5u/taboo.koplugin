@@ -19,7 +19,7 @@
 {"word":"Tower Bridge","forbidden":["Londres","Pont","Tamise","Levis","Basculant"],"theme":"géographie","difficulty":"easy"},
 {"word":"Buckingham Palace","forbidden":["Londres","Reine","Relève","Garde","Palais"],"theme":"géographie","difficulty":"easy"},
 {"word":"Statue de la Liberté","forbidden":["New York","Cadeau","France","Torche","Liberty"],"theme":"géographie","difficulty":"easy"},
-{"word":"Empire State Building","forbidden":["New York","Gratte-Ciel","King Kong","Art Déco","Manhattan"],"theme":"géographie","difficulty":"easy"},
+{"word":"Empire State Building","forbidden":["New York","Gratte-Ciel","Manhattan","Art Déco","Manhattan"],"theme":"géographie","difficulty":"easy"},
 {"word":"Golden Gate Bridge","forbidden":["San Francisco","Rouge","Suspension","Brouillard","Pont"],"theme":"géographie","difficulty":"easy"},
 {"word":"Mont Rushmore","forbidden":["Présidents","Sculptés","Dakota","Montagne","Visages"],"theme":"géographie","difficulty":"medium"},
 {"word":"Maison Blanche","forbidden":["Washington","Président","Américain","Ovale","Bureau"],"theme":"géographie","difficulty":"easy"},

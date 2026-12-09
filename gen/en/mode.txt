@@ -1,11 +1,11 @@
 T-shirt|Cotton|Short sleeves|Top|Print|Casual|easy
-Jeans|Denim|Blue|Trousers|Levi's|Pockets|easy
+Jeans|Denim|Blue|Trousers|Rivets|Pockets|easy
 Dress|Skirt|Woman|Wear|Party|Gown|easy
 Skirt|Legs|Short|Girl|Mini|Waist|easy
 Suit|Jacket|Trousers|Tie|Office|Wedding|easy
 Tie|Neck|Knot|Shirt|Suit|Bow|easy
 Bow tie|Neck|Tuxedo|Butterfly|Formal|Knot|medium
-Tuxedo|Black tie|Formal|James Bond|Jacket|Wedding|medium
+Tuxedo|Black tie|Formal|Bow tie|Jacket|Wedding|medium
 Wedding dress|Bride|White|Veil|Train|Marry|easy
 Pyjamas|Bed|Night|Sleep|Wear|Slippers|easy
 Dressing gown|Bathrobe|Morning|Belt|Fluffy|Bath|medium
@@ -13,7 +13,7 @@ Slippers|Feet|Warm|House|Fluffy|Bed|easy
 Socks|Feet|Pair|Shoes|Wool|Odd|medium
 Shoes|Feet|Laces|Walk|Heels|Pair|easy
 High heels|Shoes|Tall|Woman|Stiletto|Walk|easy
-Trainers|Shoes|Sport|Running|Nike|Laces|easy
+Trainers|Shoes|Sport|Running|Sneakers|Laces|easy
 Sandals|Summer|Feet|Toes|Beach|Straps|medium
 Flip-flops|Beach|Toes|Summer|Rubber|Sandals|medium
 Boots|Feet|Winter|Leather|Knee|Rain|easy
@@ -66,7 +66,7 @@ Sleeve|Arm|Shirt|Long|Short|Roll up|medium
 Lipstick|Mouth|Red|Makeup|Kiss|Tube|easy
 Mascara|Eyelashes|Black|Makeup|Brush|Eyes|medium
 Nail polish|Varnish|Toes|Colour|Paint|Manicure|easy
-Perfume|Smell|Bottle|Spray|Scent|Chanel|easy
+Perfume|Smell|Bottle|Spray|Scent|Fragrance|easy
 Makeup|Face|Lipstick|Foundation|Beauty|Mascara|easy
 Hair dryer|Blow|Hot air|Wet|Bathroom|Plug|easy
 Hairspray|Can|Hold|Style|Aerosol|Hairdo|hard
@@ -88,7 +88,7 @@ Leather|Cow|Jacket|Shoes|Skin|Belt|medium
 Velvet|Soft|Fabric|Plush|Curtains|Red|hard
 Denim|Jeans|Blue|Fabric|Jacket|Cotton|medium
 Lace|Wedding|Delicate|Holes|Pattern|White|hard
-Polka dots|Spots|Pattern|Circles|Dress|Minnie Mouse|medium
+Polka dots|Spots|Pattern|Circles|Dress|Retro|medium
 Tartan|Scotland|Pattern|Kilt|Checked|Clan|hard
 Sequins|Sparkle|Shiny|Dress|Disco|Sew|hard
 Corset|Tight|Waist|Laces|Victorian|Bodice|hard

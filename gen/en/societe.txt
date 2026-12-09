@@ -4,7 +4,7 @@ Halloween|October|Costume|Pumpkin|Candy|Scary|easy
 Easter|Eggs|Bunny|Chocolate|Spring|Jesus|easy
 New Year's Eve|Midnight|Countdown|Fireworks|December|Party|easy
 Valentine's Day|Love|February|Hearts|Roses|Card|easy
-Bonfire Night|Guy Fawkes|November|Fireworks|Remember|England|medium
+Bonfire Night|Effigy|November|Fireworks|Remember|England|medium
 St Patrick's Day|Ireland|Green|March|Shamrock|Parade|medium
 Fourth of July|Independence|America|Fireworks|Flag|Summer|easy
 Mother's Day|Mum|Flowers|May|Card|Breakfast|easy
@@ -74,13 +74,13 @@ Tea party|Cups|Cakes|Afternoon|Mad Hatter|Biscuits|easy
 Garage sale|Yard|Sell|Old|Cheap|Second-hand|medium
 Flea market|Second-hand|Stalls|Antiques|Cheap|Bargain|medium
 Black Friday|Sales|Shopping|November|Discount|Thanksgiving|medium
-Social media|Facebook|Instagram|Online|Posts|Followers|easy
-Influencer|Instagram|Followers|Sponsor|Online|Famous|medium
-Hashtag|Twitter|Symbol|Trend|Post|Instagram|medium
+Social media|Share|Profile|Online|Posts|Followers|easy
+Influencer|Content|Followers|Sponsor|Online|Famous|medium
+Hashtag|Pound sign|Symbol|Trend|Post|Tag|medium
 Meme|Internet|Funny|Picture|Share|Viral|medium
 Viral|Internet|Share|Spread|Popular|Video|medium
 Emoji|Smiley|Face|Phone|Message|Icon|medium
-Like|Thumbs up|Facebook|Click|Heart|Post|medium
+Like|Thumbs up|Social media|Click|Heart|Post|medium
 Text message|Phone|SMS|Send|Type|Reply|medium
 Online dating|App|Match|Profile|Swipe|Love|medium
 Blind date|Meet|Stranger|Romance|Set up|Restaurant|medium

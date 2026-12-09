@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.8.13] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- Both decks drop every card and forbidden word built on a trademarked or
+  still-copyrighted character, work or brand (cartoon, superhero, film, TV
+  and comic characters, video games, branded board games and toys, consumer
+  and tech brands), and Guy Fawkes. Public-domain tales, myths and classic
+  novels stay. English: 2,545 → 2,452 cards; the Cinema and Video games
+  themes are refilled with film-making words, traditional games and
+  public-domain stories. French: 8,402 → 8,008 cards (546 removed, 152 new
+  folk tales, fables, classic novels, playground games and French dishes).
+  About 260 forbidden words naming a brand or franchise are replaced.
+- The card order changes, so the cards dealt for a given seed differ.
+
 ## [1.8.12] - 2026-12-09
 
 ### Changed

@@ -3,7 +3,7 @@ Pillow|Head|Bed|Soft|Sleep|Fight|easy
 Sofa|Couch|Sit|Living room|Cushions|Settee|easy
 Chair|Sit|Legs|Table|Seat|Back|easy
 Table|Legs|Eat|Dinner|Wood|Chairs|easy
-Wardrobe|Clothes|Narnia|Hang|Bedroom|Doors|medium
+Wardrobe|Clothes|Hanger|Hang|Bedroom|Doors|medium
 Mirror|Reflection|Glass|Look|Bathroom|Seven years|easy
 Lamp|Light|Bulb|Shade|Switch|Desk|easy
 Light bulb|Edison|Idea|Lamp|Glass|Watt|easy
@@ -38,7 +38,7 @@ Dishwasher|Plates|Clean|Kitchen|Machine|Load|medium
 Washing machine|Clothes|Laundry|Spin|Powder|Clean|easy
 Tumble dryer|Clothes|Laundry|Warm|Spin|Lint|medium
 Iron|Clothes|Creases|Hot|Board|Shirt|medium
-Vacuum cleaner|Hoover|Dust|Suck|Carpet|Noisy|easy
+Vacuum cleaner|Hose|Dust|Suck|Carpet|Noisy|easy
 Broom|Sweep|Witch|Brush|Floor|Handle|easy
 Mop|Floor|Bucket|Wet|Clean|Wash|medium
 Bucket|Water|Handle|Mop|Spade|Carry|easy
@@ -65,7 +65,7 @@ Tablecloth|Picnic|Cover|Fabric|Dinner|Spill|medium
 Napkin|Mouth|Wipe|Paper|Dinner|Lap|medium
 Towel|Dry|Bath|Shower|Beach|Fluffy|easy
 Toothbrush|Dentist|Electric|Paste|Bristles|Morning|easy
-Toothpaste|Colgate|Tube|Brush|Mint|Squeeze|medium
+Toothpaste|Teeth|Tube|Brush|Mint|Squeeze|medium
 Soap|Wash|Bubbles|Hands|Clean|Bar|easy
 Shampoo|Hair|Wash|Bottle|Shower|Lather|medium
 Bathtub|Rubber duck|Water|Soak|Bubbles|Taps|medium
@@ -127,7 +127,7 @@ Paddling pool|Inflatable|Water|Garden|Children|Splash|medium
 Umbrella stand|Hall|Walking sticks|Door|Rain|Holder|hard
 Coat rack|Hall|Jackets|Hooks|Hang|Door|medium
 Keyring|House|Loop|Metal|Pocket|Chain|medium
-Board game|Dice|Monopoly|Family|Play|Counters|medium
+Board game|Dice|Rules|Family|Play|Counters|medium
 Dollhouse|Toy|Small|Miniature|Rooms|Furniture|medium
 Teddy bear|Toy|Soft|Cuddle|Bed|Fluffy|easy
 Piggy bank|Money|Coins|Save|Pink|Slot|medium

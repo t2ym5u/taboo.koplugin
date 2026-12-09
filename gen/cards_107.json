@@ -51,7 +51,7 @@
 {"word":"Bigfoot","forbidden":["Yéti","Forêt","Amérique","Grand","Traces"],"theme":"fun","difficulty":"easy"},
 {"word":"Yéti","forbidden":["Neige","Himalaya","Grand","Blanc","Traces"],"theme":"fun","difficulty":"easy"},
 {"word":"Fée Mélusine","forbidden":["Femme","Serpent","Fontaine","Légende","Poitou"],"theme":"fun","difficulty":"hard"},
-{"word":"Reine des Neiges","forbidden":["Elsa","Geler","Glace","Château","Anna"],"theme":"fun","difficulty":"easy"},
+{"word":"Reine des Neiges","forbidden":["Andersen","Geler","Glace","Château","Conte"],"theme":"fun","difficulty":"easy"},
 {"word":"Jack Frost","forbidden":["Froid","Givre","Hiver","Gelée","Personnage"],"theme":"fun","difficulty":"medium"},
 {"word":"Ondine","forbidden":["Eau","Nymphe","Rivière","Fée","Noyer"],"theme":"fun","difficulty":"hard"},
 {"word":"Luciole Magique","forbidden":["Lumière","Forêt","Nuit","Guider","Fée"],"theme":"fun","difficulty":"easy"},

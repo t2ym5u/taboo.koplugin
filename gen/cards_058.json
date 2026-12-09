@@ -54,7 +54,7 @@
 {"word":"Podcaster","forbidden":["Audio","Internet","Épisodes","Micro","Créer"],"theme":"métiers","difficulty":"medium"},
 {"word":"YouTubeur","forbidden":["Vidéos","Chaîne","Abonnés","Tournage","Créer"],"theme":"métiers","difficulty":"easy"},
 {"word":"Influenceur","forbidden":["Réseau","Sponsoriser","Abonnés","Social","Marque"],"theme":"métiers","difficulty":"medium"},
-{"word":"Streamer","forbidden":["Direct","Twitch","Gaming","Donation","Public"],"theme":"métiers","difficulty":"medium"},
+{"word":"Streamer","forbidden":["Direct","Chaîne","Gaming","Donation","Public"],"theme":"métiers","difficulty":"medium"},
 {"word":"Game Designer","forbidden":["Jeux","Créer","Règles","Mécaniques","Personnages"],"theme":"métiers","difficulty":"hard"},
 {"word":"Level Designer","forbidden":["Jeux","Niveaux","Créer","Obstacles","Espace"],"theme":"métiers","difficulty":"hard"},
 {"word":"Sound Designer","forbidden":["Son","Créer","Film","Jeux","Bruiteur"],"theme":"métiers","difficulty":"hard"},

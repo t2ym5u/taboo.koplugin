@@ -60,7 +60,6 @@
 {"word":"Tournevis","forbidden":["Visser","Dévisser","Lame","Pointe","Outil"],"theme":"maison","difficulty":"easy"},
 {"word":"Clé à Molette","forbidden":["Serrer","Vis","Boulon","Régler","Plomberie"],"theme":"maison","difficulty":"easy"},
 {"word":"Mètre à Ruban","forbidden":["Mesurer","Enrouler","Centimètres","Métal","Longueur"],"theme":"maison","difficulty":"easy"},
-{"word":"Scotch","forbidden":["Coller","Transparent","Rouleau","Réparer","Adhésif"],"theme":"maison","difficulty":"easy"},
 {"word":"Ciseaux","forbidden":["Couper","Lames","Tissu","Papier","Tranchant"],"theme":"maison","difficulty":"easy"},
 {"word":"Agrafeuse","forbidden":["Agrafer","Papiers","Attacher","Bureau","Métal"],"theme":"maison","difficulty":"easy"}
 ]

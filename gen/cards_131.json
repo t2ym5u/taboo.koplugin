@@ -33,7 +33,7 @@
 {"word":"Cléopâtre","forbidden":["Égypte","César","Antoine","Pharaon","Serpent"],"theme":"histoire","difficulty":"easy"},
 {"word":"Vercingétorix","forbidden":["Gaulois","Chef","César","Alésia","Prisonnier"],"theme":"histoire","difficulty":"medium"},
 {"word":"Alésia","forbidden":["Siège","César","Vercingétorix","Défaite","Gauloise"],"theme":"histoire","difficulty":"medium"},
-{"word":"Gaule","forbidden":["Gaulois","César","Conquête","Astérix","Romaine"],"theme":"histoire","difficulty":"easy"},
+{"word":"Gaule","forbidden":["Gaulois","César","Conquête","Celtes","Romaine"],"theme":"histoire","difficulty":"easy"},
 {"word":"Villes Grecques (poleis)","forbidden":["Cités","États","Autonomes","Grèce","Rivales"],"theme":"histoire","difficulty":"hard"},
 {"word":"Périclès","forbidden":["Athènes","Démocrate","Acropole","Or","Rebâtir"],"theme":"histoire","difficulty":"medium"},
 {"word":"Alexandre à Persépolis","forbidden":["Incendier","Perse","Darius","Victoire","Capital"],"theme":"histoire","difficulty":"hard"},

@@ -89,7 +89,7 @@ Pelé|Brazil|Football|World Cup|Legend|Number Ten|medium
 Babe Ruth|Baseball|Yankees|Home Run|Bambino|Legend|medium
 Jesse Owens|Sprinter|Berlin|1936|Olympics|Gold|hard
 Ayrton Senna|Formula One|Brazil|Driver|McLaren|Champion|hard
-Michael Jordan|Basketball|Bulls|NBA|Nike|Space Jam|easy
+Michael Jordan|Basketball|Bulls|NBA|Chicago|Dunk|easy
 Usain Bolt|Sprinter|Jamaica|Fastest|Lightning|100 Metres|easy
 Roger Federer|Tennis|Swiss|Wimbledon|Champion|Grand Slam|medium
 Serena Williams|Tennis|Sister|Venus|Champion|American|medium

@@ -6,14 +6,14 @@ Tiger|Stripes|Orange|Big cat|India|Roar|easy
 Giraffe|Neck|Tall|Spots|Africa|Leaves|easy
 Zebra|Stripes|Black|White|Horse|Africa|easy
 Monkey|Banana|Tree|Swing|Ape|Tail|easy
-Gorilla|Ape|Silverback|Chest|Jungle|King Kong|easy
+Gorilla|Ape|Silverback|Chest|Jungle|Primate|easy
 Chimpanzee|Ape|Jane Goodall|Monkey|Intelligent|Banana|medium
 Panda|Bamboo|China|Black|White|Bear|easy
 Polar bear|Arctic|White|Ice|Seal|Cold|easy
 Koala|Australia|Eucalyptus|Tree|Marsupial|Sleep|easy
 Kangaroo|Australia|Jump|Pouch|Joey|Hop|easy
 Penguin|Antarctica|Ice|Waddle|Black|Fly|easy
-Dolphin|Sea|Intelligent|Flipper|Clicks|Mammal|easy
+Dolphin|Sea|Intelligent|Fins|Clicks|Mammal|easy
 Whale|Ocean|Big|Blue|Mammal|Blowhole|easy
 Shark|Teeth|Jaws|Fin|Ocean|Bite|easy
 Octopus|Tentacles|Eight|Ink|Sea|Arms|easy
@@ -32,15 +32,15 @@ Hamster|Wheel|Cage|Cheeks|Rodent|Pet|easy
 Guinea pig|Rodent|Pet|Cage|Squeak|Hutch|medium
 Mouse|Cheese|Squeak|Small|Rodent|Trap|easy
 Squirrel|Nuts|Tree|Tail|Bushy|Acorns|easy
-Hedgehog|Spikes|Prickles|Ball|Garden|Sonic|medium
+Hedgehog|Spikes|Prickles|Ball|Garden|Hibernate|medium
 Fox|Red|Sly|Tail|Cunning|Den|easy
 Wolf|Howl|Pack|Moon|Grey|Big Bad|easy
 Bear|Honey|Hibernate|Grizzly|Teddy|Paw|easy
-Deer|Antlers|Bambi|Forest|Stag|Doe|medium
-Reindeer|Santa|Rudolph|Antlers|Sleigh|Lapland|medium
+Deer|Antlers|Fawn|Forest|Stag|Doe|medium
+Reindeer|Santa|Herd|Antlers|Sleigh|Lapland|medium
 Moose|Antlers|Canada|Big|Elk|Forest|medium
 Horse|Ride|Saddle|Gallop|Mane|Neigh|easy
-Donkey|Ears|Bray|Stubborn|Mule|Shrek|medium
+Donkey|Ears|Bray|Stubborn|Mule|Hee-haw|medium
 Cow|Milk|Moo|Farm|Udder|Beef|easy
 Pig|Pink|Oink|Mud|Farm|Bacon|easy
 Sheep|Wool|Baa|Lamb|Flock|Shepherd|easy
@@ -58,7 +58,7 @@ Peacock|Feathers|Tail|Blue|Display|Proud|medium
 Pigeon|City|Grey|Coo|Statue|Square|medium
 Robin|Red|Winter|Christmas|Bird|Garden|medium
 Crow|Black|Bird|Caw|Clever|Scarecrow|medium
-Woodpecker|Tree|Drum|Beak|Knock|Woody|medium
+Woodpecker|Tree|Drum|Beak|Knock|Peck|medium
 Hummingbird|Tiny|Wings|Hover|Nectar|Fast|medium
 Ostrich|Big|Bird|Run|Sand|Egg|medium
 Bat|Night|Fly|Cave|Vampire|Upside down|easy
@@ -82,8 +82,8 @@ Rhinoceros|Horn|Africa|Grey|Thick|Charge|medium
 Cheetah|Fast|Spots|Run|Africa|Cat|medium
 Leopard|Spots|Big cat|Tree|Africa|Change|medium
 Jaguar|Spots|Big cat|Car|Amazon|Jungle|medium
-Hyena|Laugh|Scavenger|Africa|Spots|Lion King|medium
-Meerkat|Stand|Lookout|Desert|Timon|Burrow|medium
+Hyena|Laugh|Scavenger|Africa|Spots|Cackle|medium
+Meerkat|Stand|Lookout|Desert|Africa|Burrow|medium
 Sloth|Slow|Tree|Hang|Lazy|Rainforest|medium
 Armadillo|Shell|Armour|Ball|Texas|Roll|hard
 Platypus|Duck|Bill|Eggs|Australia|Mammal|hard
@@ -118,7 +118,7 @@ Toad|Frog|Warts|Brown|Pond|Hop|hard
 Salamander|Amphibian|Lizard|Fire|Newt|Wet|hard
 Axolotl|Mexico|Pink|Smile|Amphibian|Regrow|hard
 Puffer fish|Spikes|Inflate|Poison|Ball|Fugu|medium
-Clownfish|Nemo|Orange|Stripes|Anemone|Reef|medium
+Clownfish|Fish|Orange|Stripes|Anemone|Reef|medium
 Stingray|Flat|Tail|Barb|Sea|Sand|medium
 Eel|Slippery|Long|Electric|Snake|Water|hard
 Squid|Tentacles|Ink|Calamari|Sea|Giant|medium
@@ -129,12 +129,12 @@ Prawn|Shrimp|Pink|Seafood|Cocktail|Shell|medium
 T. rex|Dinosaur|Arms|Teeth|Jurassic|Big|easy
 Triceratops|Dinosaur|Three|Horns|Frill|Plant-eater|medium
 Stegosaurus|Dinosaur|Plates|Spikes|Tail|Back|hard
-Velociraptor|Dinosaur|Jurassic Park|Claw|Fast|Pack|hard
+Velociraptor|Dinosaur|Feathers|Claw|Fast|Pack|hard
 Brontosaurus|Dinosaur|Neck|Long|Big|Plant-eater|hard
 Pterodactyl|Fly|Wings|Dinosaur|Reptile|Prehistoric|hard
 Mammoth|Woolly|Ice Age|Tusks|Elephant|Extinct|medium
 Dodo|Extinct|Mauritius|Bird|Flightless|Dead|hard
-Sabre-toothed tiger|Fangs|Ice Age|Extinct|Big cat|Diego|hard
+Sabre-toothed tiger|Fangs|Ice Age|Extinct|Big cat|Prehistoric|hard
 Unicorn|Horn|Horse|Magic|Rainbow|Myth|easy
 Dragon|Fire|Wings|Scales|Breathe|Knight|easy
 Loch Ness Monster|Scotland|Nessie|Lake|Myth|Neck|medium
@@ -166,5 +166,5 @@ Paw|Foot|Cat|Dog|Print|Claws|medium
 Feather|Bird|Light|Quill|Pillow|Wing|medium
 Vet|Animal|Doctor|Pet|Sick|Clinic|medium
 Zoo|Animals|Cages|Visit|Keeper|Lions|easy
-Safari|Africa|Jeep|Animals|Lions|Kenya|medium
+Safari|Africa|Binoculars|Animals|Lions|Kenya|medium
 Aquarium|Fish|Tank|Glass|Water|Sea life|medium

@@ -27,7 +27,7 @@
 {"word":"Bagpipe","forbidden":["Écosse","Cornemuse","Poche","Air","Highland"],"theme":"musique","difficulty":"medium"},
 {"word":"Bansuri","forbidden":["Inde","Flûte","Bambou","Krishna","Classique"],"theme":"musique","difficulty":"hard"},
 {"word":"Shakuhachi","forbidden":["Japon","Flûte","Bambou","Zen","Méditation"],"theme":"musique","difficulty":"hard"},
-{"word":"Ocarina","forbidden":["Terre","Cuite","Zelda","Petit","Sifflet"],"theme":"musique","difficulty":"medium"},
+{"word":"Ocarina","forbidden":["Terre","Cuite","Argile","Petit","Sifflet"],"theme":"musique","difficulty":"medium"},
 {"word":"Flûte de Pan","forbidden":["Roseaux","Multiples","Tubes","Pérou","Pan"],"theme":"musique","difficulty":"medium"},
 {"word":"Balalaïka","forbidden":["Russe","Triangle","Cordes","Folk","Orchestre"],"theme":"musique","difficulty":"medium"},
 {"word":"Domra","forbidden":["Russe","Cordes","Rond","Plectre","Folk"],"theme":"musique","difficulty":"hard"},

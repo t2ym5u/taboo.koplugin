@@ -106,7 +106,6 @@ Tap Dance|Shoes|Click|Fred Astaire|Feet|Metal|medium
 Gospel|Church|Choir|Soul|Sing|Praise|hard
 Musical|Broadway|Sing|Dance|Theater|Show|easy
 Broadway|New York|Theater|Musical|Show|Lights|medium
-The Phantom of the Opera|Mask|Lloyd Webber|Musical|Paris|Chandelier|medium
 Marching Band|Parade|Drums|Uniform|Brass|Football|medium
 Synthesizer|Keyboard|Electronic|Eighties|Sound|Moog|hard
 Cymbals|Crash|Drums|Brass|Clash|Pair|medium

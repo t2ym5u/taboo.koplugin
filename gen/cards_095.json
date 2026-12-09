@@ -52,7 +52,7 @@
 {"word":"Net Art","forbidden":["Internet","Oeuvre","Navigateur","Digital","En Ligne"],"theme":"arts","difficulty":"hard"},
 {"word":"Pixel Art","forbidden":["Pixels","Rétro","Jeu","Vidéo","8-Bit"],"theme":"arts","difficulty":"easy"},
 {"word":"Glitch Art","forbidden":["Bugs","Esthétique","Erreurs","Numérique","Pixelisé"],"theme":"arts","difficulty":"hard"},
-{"word":"Voxel Art","forbidden":["3D","Pixels","Cubes","Modèle","Minecraft"],"theme":"arts","difficulty":"hard"},
+{"word":"Voxel Art","forbidden":["3D","Pixels","Cubes","Modèle","Blocs"],"theme":"arts","difficulty":"hard"},
 {"word":"Origami","forbidden":["Plier","Papier","Japon","Grue","Forme"],"theme":"arts","difficulty":"easy"},
 {"word":"Kirigami","forbidden":["Papier","Couper","Origami","Découpe","3D"],"theme":"arts","difficulty":"medium"},
 {"word":"Quilling","forbidden":["Papier","Enrouler","Motifs","Décoratif","Formes"],"theme":"arts","difficulty":"medium"},

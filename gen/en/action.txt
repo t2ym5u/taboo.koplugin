@@ -56,11 +56,11 @@ Drop|Fall|Let go|Floor|Hand|Break|medium
 Spill|Drink|Liquid|Mess|Cup|Accident|medium
 Break|Smash|Glass|Snap|Pieces|Broken|easy
 Fix|Repair|Broken|Tools|Mend|Mechanic|easy
-Build|Construct|Bricks|House|Lego|Make|easy
+Build|Construct|Bricks|House|Hammer|Make|easy
 Dig|Shovel|Hole|Ground|Dirt|Garden|easy
 Plant|Seed|Garden|Soil|Grow|Water|medium
 Sweep|Broom|Floor|Dust|Clean|Brush|medium
-Vacuum|Hoover|Carpet|Dust|Clean|Noisy|easy
+Vacuum|Hose|Carpet|Dust|Clean|Noisy|easy
 Fold|Clothes|Paper|Crease|Laundry|Origami|medium
 Wash|Soap|Water|Clean|Hands|Dishes|medium
 Scrub|Brush|Clean|Hard|Dirt|Floor|medium
@@ -124,7 +124,7 @@ Skate|Ice|Rink|Wheels|Glide|Board|easy
 Slide|Playground|Slip|Down|Ice|Glide|easy
 Sneak|Quiet|Hide|Tiptoe|Secret|Creep|medium
 Hide|Seek|Find|Behind|Secret|Cover|medium
-Search|Look|Find|Lost|Google|Hunt|medium
+Search|Look|Find|Lost|Explore|Hunt|medium
 Borrow|Lend|Return|Library|Take|Give back|hard
 Steal|Thief|Take|Rob|Crime|Pickpocket|easy
 Lie|Truth|False|Fib|Pinocchio|Liar|medium

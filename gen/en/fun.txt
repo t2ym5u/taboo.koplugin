@@ -98,7 +98,7 @@ Goosebumps|Cold|Skin|Fear|Shiver|Chill|medium
 Yawn|Tired|Mouth|Sleepy|Bored|Contagious|easy
 Bigfoot|Hairy|Forest|Footprint|Legend|Ape|medium
 Yeti|Snow|Himalayas|Abominable|Hairy|Legend|medium
-Mermaid|Tail|Sea|Fish|Ariel|Swim|easy
+Mermaid|Tail|Sea|Fish|Scales|Swim|easy
 Fairy godmother|Wand|Cinderella|Wish|Magic|Pumpkin|medium
 Wishing well|Coin|Throw|Water|Penny|Bucket|medium
 Jack and the Beanstalk|Giant|Climb|Cow|Fee-fi-fo-fum|Golden goose|medium
@@ -110,9 +110,7 @@ Horseshoe|Luck|Iron|Hoof|Nail|Door|medium
 Crossed fingers|Hope|Luck|Hand|Lie|Wish|medium
 Mood ring|Color|Finger|Feelings|Change|Jewellery|hard
 Lava lamp|Blobs|Wax|Seventies|Light|Groovy|hard
-Slinky|Spring|Stairs|Toy|Metal|Walk|medium
 Yo-yo|String|Up|Down|Toy|Spin|medium
-Silly putty|Bounce|Stretch|Egg|Pink|Toy|hard
 Jack-in-the-box|Pop|Crank|Toy|Clown|Surprise|hard
 Practical joke|Prank|Trick|Laugh|Fool|Victim|medium
 Stink bomb|Smell|Prank|Throw|Rotten eggs|Nasty|medium

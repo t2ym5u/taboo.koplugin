@@ -1,41 +1,9 @@
-Mario|Plumber|Nintendo|Luigi|Mushroom|Princess Peach|easy
-Luigi|Mario|Green|Brother|Plumber|Nintendo|easy
-Princess Peach|Mario|Castle|Pink|Rescue|Mushroom Kingdom|medium
-Bowser|Mario|Villain|Turtle|Spikes|Koopa|medium
-Yoshi|Dinosaur|Green|Mario|Tongue|Egg|medium
-Donkey Kong|Gorilla|Barrels|Nintendo|Bananas|Ape|easy
-Pac-Man|Ghosts|Yellow|Dots|Maze|Eat|easy
-Tetris|Blocks|Falling|Lines|Russian|Shapes|easy
-Minecraft|Blocks|Creeper|Build|Steve|Pixel|easy
-The Legend of Zelda|Link|Hyrule|Triforce|Sword|Nintendo|medium
-Link|Zelda|Green Tunic|Sword|Hyrule|Elf|medium
-Sonic the Hedgehog|Blue|Fast|Rings|Sega|Tails|easy
-Pokemon|Pikachu|Catch|Ball|Trainer|Gotta Catch|easy
-Pokeball|Pokemon|Catch|Red|White|Throw|medium
-Space Invaders|Aliens|Arcade|Shoot|Rows|Retro|medium
-Asteroids|Arcade|Rocks|Spaceship|Shoot|Atari|hard
-Pong|Tennis|Paddles|Ball|Atari|First|medium
-Frogger|Hop|Road|Cross|Logs|Cars|hard
-Angry Birds|Slingshot|Pigs|Catapult|Phone|Red|easy
-Candy Crush|Match|Sweets|Phone|Levels|Three|easy
-Fortnite|Battle Royale|Build|Dance|Skins|Storm|easy
-Lara Croft|Tomb Raider|Archaeologist|Ponytail|Pistols|Adventurer|medium
-Street Fighter|Ryu|Hadouken|Arcade|Punch|Combo|medium
-The Sims|Life|Simulation|Build|House|Plumbob|medium
-Animal Crossing|Island|Villagers|Tom Nook|Nintendo|Fishing|medium
-Mario Kart|Racing|Banana|Shell|Nintendo|Rainbow Road|easy
-Super Smash Bros|Fighting|Nintendo|Characters|Knock Off|Platform|hard
-Kirby|Pink|Puff|Inhale|Nintendo|Round|hard
-Game Boy|Nintendo|Handheld|Tetris|Grey|Cartridge|hard
-PlayStation|Sony|Console|Controller|Games|PS|easy
-Xbox|Microsoft|Console|Controller|Games|Halo|easy
-Nintendo Switch|Console|Joy-Con|Handheld|Dock|Mario|medium
 Joystick|Arcade|Lever|Control|Button|Move|medium
 Controller|Buttons|Console|Hold|Joystick|Play|easy
 Arcade|Coins|Machines|Retro|High Score|Games|easy
 High Score|Points|Best|Record|Leaderboard|Beat|easy
 Game Over|Lose|End|Lives|Continue|Screen|easy
-Extra Life|One-up|Mushroom|Bonus|Heart|Continue|medium
+Extra Life|One-up|Collect|Bonus|Heart|Continue|medium
 Final Boss|Last|Enemy|Level|Defeat|Hardest|medium
 Level Up|Experience|Points|Stronger|Next|Character|medium
 Save Point|Checkpoint|Progress|Continue|Restart|Game|medium
@@ -47,17 +15,12 @@ Gamer|Player|Console|Controller|Online|Hours|easy
 Pixel Art|Squares|Retro|8-bit|Blocky|Sprites|hard
 Chess|Checkmate|King|Queen|Board|Pawn|easy
 Checkmate|Chess|King|Win|Trapped|Game Over|medium
-Monopoly|Board Game|Properties|Hotels|Jail|Money|easy
-Scrabble|Letters|Tiles|Words|Board|Points|easy
-Cluedo|Murder|Mystery|Colonel Mustard|Library|Candlestick|medium
 Snakes and Ladders|Board Game|Dice|Climb|Slide|Squares|easy
-Jenga|Blocks|Tower|Wood|Fall|Pull|easy
 Dominoes|Tiles|Dots|Fall|Line|Spots|easy
 Backgammon|Board|Dice|Checkers|Points|Ancient|hard
 Checkers|Board|Red|Black|Jump|King Me|easy
 Dice|Roll|Six|Cube|Dots|Luck|easy
 Jigsaw Puzzle|Pieces|Picture|Fit|Edges|Box|easy
-Rubik's Cube|Colors|Twist|Solve|Squares|Puzzle|easy
 Sudoku|Numbers|Grid|Nine|Puzzle|Newspaper|easy
 Crossword|Clues|Grid|Newspaper|Puzzle|Across|easy
 Solitaire|Cards|Alone|Patience|Computer|Stack|medium
@@ -66,27 +29,17 @@ Tic-Tac-Toe|Noughts|Crosses|Grid|Three|Line|easy
 Hangman|Letters|Guess|Word|Gallows|Drawing|medium
 Treasure Hunt|Clues|Map|Find|Prize|Search|easy
 Bingo|Numbers|Card|Call|Daub|Full House|easy
-Trivial Pursuit|Quiz|Wedges|Questions|Board Game|Pie|medium
-Uno|Cards|Colors|Draw Four|Reverse|Skip|easy
 Battleship|Grid|Sink|Ships|Hit|Miss|medium
-Connect Four|Discs|Row|Drop|Grid|Yellow|medium
 Pinball|Flippers|Score|Machine|Tilt|Arcade|medium
-Duck Hunt|Gun|Dog|Laugh|Nintendo|Shoot|medium
-Crash Bandicoot|PlayStation|Orange|Fox|Spin|Crates|hard
-Q*bert|Pyramid|Cubes|Hop|Orange|Arcade|hard
-Tamagotchi|Virtual Pet|Egg|Feed|Keychain|Beeping|medium
-Lemmings|Cliff|Green Hair|Rescue|Dig|Puzzle|hard
-Pictionary|Draw|Guess|Board Game|Timer|Sketch|medium
-Twister|Mat|Spots|Left Hand|Colors|Spinner|easy
 Marbles|Glass|Roll|Shoot|Children|Balls|easy
-Game Console|Play|Controller|TV|PlayStation|Nintendo|easy
+Game Console|Play|Controller|TV|Buttons|Cartridge|easy
 Video Game|Console|Play|Screen|Controller|Level|easy
 Playing Cards|Deck|Shuffle|Hearts|Spades|Deal|easy
 Hopscotch|Chalk|Squares|Hop|Playground|Jump|easy
 Mahjong|Tiles|Chinese|Four|Players|Dragon|hard
 Spinning Top|Toy|Turn|Whirl|Floor|Wobble|medium
 Escape Room|Locked|Clues|Puzzle|Team|Key|medium
-Power-up|Mushroom|Bonus|Stronger|Collect|Star|medium
+Power-up|Boost|Bonus|Stronger|Collect|Star|medium
 Leaderboard|Ranking|Top|Scores|Players|Best|medium
 Side Quest|Mission|Optional|Story|Reward|Adventure|hard
 Open World|Explore|Map|Free|Roam|Adventure|hard
@@ -106,3 +59,30 @@ Cartridge|Slot|Console|Insert|Blow|Old|medium
 Cutscene|Film|Story|Skip|Watch|Between|hard
 Marble Run|Track|Roll|Build|Glass|Toy|medium
 Dungeon|Monsters|Underground|Dragon|Treasure|Castle|medium
+Ludo|Board Game|Dice|Four Colours|Home|Counters|easy
+Tiddlywinks|Counters|Flick|Cup|Small Discs|Squidge|hard
+Mancala|Seeds|Pits|Africa|Board|Sowing|hard
+Nine Men's Morris|Mill|Board|Counters|Ancient|Three in a Row|hard
+Shogi|Japanese|Chess|Pieces|Board|Promote|hard
+Cribbage|Pegs|Cards|Board|Fifteen|Points|hard
+Rummy|Cards|Sets|Runs|Melds|Discard|medium
+Old Maid|Cards|Pairs|Last|Left|Lady|medium
+Pick-up Sticks|Pile|Steady|Hand|Colours|Remove|medium
+Jacks|Ball|Bounce|Pick Up|Metal|Throw|medium
+Conkers|Horse Chestnut|String|Autumn|Smash|Playground|medium
+Blind Man's Buff|Blindfold|Catch|Party|Touch|Guess|hard
+Simon Says|Command|Copy|Leader|Out|Do This|easy
+Dots and Boxes|Lines|Squares|Pencil|Grid|Paper|medium
+Cat's Cradle|String|Fingers|Loop|Shapes|Two Players|hard
+Platform Game|Jump|Levels|Ledges|Side-scrolling|Run|medium
+Puzzle Game|Brain|Solve|Levels|Logic|Pieces|medium
+Racing Game|Cars|Track|Laps|Steering Wheel|Fast|easy
+Hit Points|Health|Bar|Damage|Zero|Life|hard
+Inventory|Items|Bag|Carry|Slots|Collect|hard
+Loading Screen|Wait|Bar|Progress|Percent|Slow|medium
+Pause Button|Stop|Freeze|Break|Menu|Controller|easy
+Bonus Level|Secret|Extra|Stage|Reward|Hidden|hard
+Claw Machine|Grab|Toy|Arcade|Coins|Prize|medium
+Treasure Chest|Gold|Pirate|Lock|Box|Coins|easy
+Tug of War|Rope|Pull|Teams|Strength|Mud|easy
+Leapfrog|Jump|Over|Back|Crouch|Children|easy

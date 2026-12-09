@@ -1,7 +1,6 @@
 [
 {"word":"Gastronomie","forbidden":["Cuisine","Art","Raffinée","Goût","Restaurant"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Chef","forbidden": ["Cuisine", "Étoile", "Restaurant", "Brigade", "Casque"],"theme":"alimentation","difficulty":"easy"},
-{"word":"Michelin","forbidden":["Étoile","Guide","Restaurant","Gastronomie","Pneu"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Bistrot","forbidden":["Restaurant","Simple","Français","Plats","Quartier"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Brasserie","forbidden":["Restaurant","Bière","Grand","Bruit","Alsace"],"theme":"alimentation","difficulty":"medium"},
 {"word":"Auberge","forbidden":["Rural","Restaurant","Accueil","Chambre","Cuisine"],"theme":"alimentation","difficulty":"medium"},

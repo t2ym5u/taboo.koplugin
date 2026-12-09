@@ -2,7 +2,7 @@
 {"word":"Voyage en Backpack","forbidden":["Sac","Dos","Voyager","Léger","Auberge"],"theme":"fun","difficulty":"easy"},
 {"word":"Tour du Monde","forbidden":["Continent","Globe","Carte","Long","Voyage"],"theme":"fun","difficulty":"easy"},
 {"word":"Croisière","forbidden":["Bateau","Paquebot","Port","Escale","Luxe"],"theme":"fun","difficulty":"easy"},
-{"word":"Safari","forbidden":["Afrique","Animaux","Savane","Jeep","Lion"],"theme":"fun","difficulty":"easy"},
+{"word":"Safari","forbidden":["Afrique","Animaux","Savane","4x4","Lion"],"theme":"fun","difficulty":"easy"},
 {"word":"Trekking","forbidden":["Marche","Montagne","Randonnée","Sac","Trail"],"theme":"fun","difficulty":"easy"},
 {"word":"Voyage en Train","forbidden":["Rail","Traversée","Paysages","Wagon","Continent"],"theme":"fun","difficulty":"easy"},
 {"word":"Camping Sauvage","forbidden":["Nature","Tente","Sans","Aménagé","Nuit"],"theme":"fun","difficulty":"easy"},

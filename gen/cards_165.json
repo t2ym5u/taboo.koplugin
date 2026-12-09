@@ -1,0 +1,1826 @@
+[
+  {
+    "word": "Petits Chevaux",
+    "forbidden": [
+      "Dés",
+      "Plateau",
+      "Écurie",
+      "Quatre Couleurs",
+      "Pions"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jeu de Dames",
+    "forbidden": [
+      "Pions",
+      "Damier",
+      "Prendre",
+      "Diagonale",
+      "Noir"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Osselets",
+    "forbidden": [
+      "Lancer",
+      "Attraper",
+      "Petits Os",
+      "Cour",
+      "Adresse"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Billes",
+    "forbidden": [
+      "Verre",
+      "Rouler",
+      "Cour de Récréation",
+      "Calot",
+      "Gagner"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Marelle",
+    "forbidden": [
+      "Craie",
+      "Cases",
+      "Sauter",
+      "Ciel",
+      "Terre"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Corde à Sauter",
+    "forbidden": [
+      "Sauter",
+      "Tourner",
+      "Rythme",
+      "Cour",
+      "Comptine"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chat Perché",
+    "forbidden": [
+      "Toucher",
+      "Courir",
+      "Hauteur",
+      "Cour",
+      "Attraper"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ni Oui Ni Non",
+    "forbidden": [
+      "Répondre",
+      "Interdit",
+      "Questions",
+      "Piège",
+      "Perdre"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jacques a Dit",
+    "forbidden": [
+      "Ordre",
+      "Imiter",
+      "Chef",
+      "Éliminé",
+      "Consigne"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chaises Musicales",
+    "forbidden": [
+      "Musique",
+      "S'asseoir",
+      "Arrêt",
+      "Fête",
+      "Éliminer"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Tir à la Corde",
+    "forbidden": [
+      "Tirer",
+      "Équipes",
+      "Force",
+      "Boue",
+      "Ligne"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bilboquet",
+    "forbidden": [
+      "Boule",
+      "Bâton",
+      "Ficelle",
+      "Attraper",
+      "Bois"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Quilles",
+    "forbidden": [
+      "Boule",
+      "Renverser",
+      "Neuf",
+      "Lancer",
+      "Bois"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jeu de Paume",
+    "forbidden": [
+      "Ancêtre",
+      "Tennis",
+      "Balle",
+      "Main",
+      "Royal"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Dames Chinoises",
+    "forbidden": [
+      "Étoile",
+      "Billes",
+      "Plateau",
+      "Sauter",
+      "Six"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pendu",
+    "forbidden": [
+      "Lettres",
+      "Deviner",
+      "Potence",
+      "Mot",
+      "Dessin"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bataille Corse",
+    "forbidden": [
+      "Cartes",
+      "Taper",
+      "Paquet",
+      "Vite",
+      "Main"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pouilleux",
+    "forbidden": [
+      "Cartes",
+      "Valet",
+      "Paires",
+      "Perdant",
+      "Enfants"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Barbe-Bleue",
+    "forbidden": [
+      "Clé",
+      "Château",
+      "Épouses",
+      "Perrault",
+      "Chambre Interdite"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Joueur de Flûte de Hamelin",
+    "forbidden": [
+      "Rats",
+      "Enfants",
+      "Musique",
+      "Ville",
+      "Allemagne"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Boucle d'Or",
+    "forbidden": [
+      "Ours",
+      "Soupe",
+      "Lit",
+      "Trois",
+      "Chaise"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Le Lièvre et la Tortue",
+    "forbidden": [
+      "Course",
+      "Lent",
+      "Rapide",
+      "La Fontaine",
+      "Fable"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Le Corbeau et le Renard",
+    "forbidden": [
+      "Fromage",
+      "Flatterie",
+      "La Fontaine",
+      "Fable",
+      "Bec"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "La Cigale et la Fourmi",
+    "forbidden": [
+      "Chanter",
+      "Été",
+      "Hiver",
+      "La Fontaine",
+      "Fable"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Le Loup et l'Agneau",
+    "forbidden": [
+      "Fable",
+      "La Fontaine",
+      "Raison",
+      "Plus Fort",
+      "Ruisseau"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jean de La Fontaine",
+    "forbidden": [
+      "Fables",
+      "Poète",
+      "Animaux",
+      "Morale",
+      "XVIIe"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Charles Perrault",
+    "forbidden": [
+      "Contes",
+      "Cendrillon",
+      "Chaperon",
+      "XVIIe",
+      "Ma Mère l'Oye"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Les Frères Grimm",
+    "forbidden": [
+      "Contes",
+      "Allemands",
+      "Hansel",
+      "Blanche-Neige",
+      "Jacob"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Hans Christian Andersen",
+    "forbidden": [
+      "Contes",
+      "Danois",
+      "Petite Sirène",
+      "Vilain Petit Canard",
+      "Copenhague"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "La Petite Fille aux Allumettes",
+    "forbidden": [
+      "Andersen",
+      "Froid",
+      "Noël",
+      "Flamme",
+      "Rue"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Les Habits Neufs de l'Empereur",
+    "forbidden": [
+      "Nu",
+      "Tisserands",
+      "Enfant",
+      "Andersen",
+      "Invisible"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "La Princesse au Petit Pois",
+    "forbidden": [
+      "Matelas",
+      "Lit",
+      "Andersen",
+      "Sensible",
+      "Royale"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Soldat de Plomb",
+    "forbidden": [
+      "Danseuse",
+      "Jambe",
+      "Andersen",
+      "Jouet",
+      "Fondre"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Peau d'Âne",
+    "forbidden": [
+      "Perrault",
+      "Robe",
+      "Princesse",
+      "Fuir",
+      "Gâteau"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Riquet à la Houppe",
+    "forbidden": [
+      "Perrault",
+      "Laid",
+      "Esprit",
+      "Princesse",
+      "Intelligent"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "La Chèvre de Monsieur Seguin",
+    "forbidden": [
+      "Daudet",
+      "Loup",
+      "Montagne",
+      "Liberté",
+      "Blanquette"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gargantua",
+    "forbidden": [
+      "Rabelais",
+      "Géant",
+      "Manger",
+      "Pantagruel",
+      "Renaissance"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Le Baron de Münchhausen",
+    "forbidden": [
+      "Mensonges",
+      "Boulet",
+      "Exagérer",
+      "Aventures",
+      "Lune"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "D'Artagnan",
+    "forbidden": [
+      "Mousquetaires",
+      "Dumas",
+      "Gascon",
+      "Épée",
+      "Athos"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Les Trois Mousquetaires",
+    "forbidden": [
+      "Dumas",
+      "Athos",
+      "Porthos",
+      "Aramis",
+      "Épée"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Le Comte de Monte-Cristo",
+    "forbidden": [
+      "Dumas",
+      "Évasion",
+      "Trésor",
+      "Vengeance",
+      "Château d'If"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cyrano de Bergerac",
+    "forbidden": [
+      "Nez",
+      "Rostand",
+      "Roxane",
+      "Poète",
+      "Balcon"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Jean Valjean",
+    "forbidden": [
+      "Misérables",
+      "Hugo",
+      "Bagnard",
+      "Chandeliers",
+      "Javert"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cosette",
+    "forbidden": [
+      "Misérables",
+      "Hugo",
+      "Thénardier",
+      "Seau",
+      "Orpheline"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gavroche",
+    "forbidden": [
+      "Misérables",
+      "Hugo",
+      "Gamin",
+      "Barricade",
+      "Paris"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Phileas Fogg",
+    "forbidden": [
+      "Verne",
+      "Tour du Monde",
+      "Pari",
+      "Quatre-Vingts Jours",
+      "Passepartout"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Capitaine Nemo",
+    "forbidden": [
+      "Verne",
+      "Nautilus",
+      "Sous-Marin",
+      "Océan",
+      "Mystérieux"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Nautilus",
+    "forbidden": [
+      "Sous-Marin",
+      "Verne",
+      "Capitaine",
+      "Vingt Mille Lieues",
+      "Océan"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Michel Strogoff",
+    "forbidden": [
+      "Verne",
+      "Courrier",
+      "Tsar",
+      "Sibérie",
+      "Aveuglé"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Robinson Crusoé",
+    "forbidden": [
+      "Île",
+      "Naufrage",
+      "Vendredi",
+      "Defoe",
+      "Seul"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gulliver",
+    "forbidden": [
+      "Lilliput",
+      "Géants",
+      "Swift",
+      "Voyages",
+      "Minuscules"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Long John Silver",
+    "forbidden": [
+      "Pirate",
+      "Jambe de Bois",
+      "Perroquet",
+      "Trésor",
+      "Stevenson"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "L'Île au Trésor",
+    "forbidden": [
+      "Stevenson",
+      "Pirates",
+      "Carte",
+      "Coffre",
+      "Perroquet"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Docteur Jekyll",
+    "forbidden": [
+      "Hyde",
+      "Potion",
+      "Double",
+      "Stevenson",
+      "Monstre"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Chien des Baskerville",
+    "forbidden": [
+      "Holmes",
+      "Lande",
+      "Malédiction",
+      "Conan Doyle",
+      "Brume"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Docteur Watson",
+    "forbidden": [
+      "Holmes",
+      "Ami",
+      "Médecin",
+      "Baker Street",
+      "Assistant"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Arsène Lupin",
+    "forbidden": [
+      "Gentleman",
+      "Cambrioleur",
+      "Leblanc",
+      "Monocle",
+      "Voleur"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Rouletabille",
+    "forbidden": [
+      "Journaliste",
+      "Leroux",
+      "Mystère",
+      "Chambre Jaune",
+      "Enquête"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Le Fantôme de l'Opéra",
+    "forbidden": [
+      "Leroux",
+      "Masque",
+      "Lustre",
+      "Paris",
+      "Christine"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Black Beauty",
+    "forbidden": [
+      "Cheval",
+      "Noir",
+      "Roman",
+      "Anna Sewell",
+      "Écurie"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Le Livre de la Jungle",
+    "forbidden": [
+      "Mowgli",
+      "Kipling",
+      "Baloo",
+      "Bagheera",
+      "Loups"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Mowgli",
+    "forbidden": [
+      "Jungle",
+      "Loups",
+      "Kipling",
+      "Enfant",
+      "Baloo"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Baloo",
+    "forbidden": [
+      "Ours",
+      "Kipling",
+      "Jungle",
+      "Mowgli",
+      "Sage"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Bagheera",
+    "forbidden": [
+      "Panthère",
+      "Noire",
+      "Kipling",
+      "Mowgli",
+      "Jungle"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Shere Khan",
+    "forbidden": [
+      "Tigre",
+      "Kipling",
+      "Mowgli",
+      "Jungle",
+      "Ennemi"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kaa",
+    "forbidden": [
+      "Serpent",
+      "Python",
+      "Hypnose",
+      "Kipling",
+      "Jungle"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Nils Holgersson",
+    "forbidden": [
+      "Oies",
+      "Suède",
+      "Voyage",
+      "Lagerlöf",
+      "Petit"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Dorothy",
+    "forbidden": [
+      "Oz",
+      "Kansas",
+      "Chaussures",
+      "Toto",
+      "Tornade"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Lapin Blanc",
+    "forbidden": [
+      "Alice",
+      "Montre",
+      "Retard",
+      "Terrier",
+      "Merveilles"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Capitaine Fracasse",
+    "forbidden": [
+      "Gautier",
+      "Comédiens",
+      "Baron",
+      "Cape",
+      "Épée"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Pierre et le Loup",
+    "forbidden": [
+      "Prokofiev",
+      "Conte Musical",
+      "Instruments",
+      "Canard",
+      "Chasseurs"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lancelot",
+    "forbidden": [
+      "Chevalier",
+      "Table Ronde",
+      "Guenièvre",
+      "Lac",
+      "Arthur"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Perceval",
+    "forbidden": [
+      "Graal",
+      "Chevalier",
+      "Table Ronde",
+      "Naïf",
+      "Quête"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "La Table Ronde",
+    "forbidden": [
+      "Chevaliers",
+      "Arthur",
+      "Camelot",
+      "Égalité",
+      "Graal"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tristan et Iseut",
+    "forbidden": [
+      "Philtre",
+      "Amour",
+      "Légende",
+      "Bretagne",
+      "Tragique"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Le Roman de Renart",
+    "forbidden": [
+      "Renard",
+      "Ysengrin",
+      "Ruse",
+      "Moyen Âge",
+      "Loup"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "La Bête du Gévaudan",
+    "forbidden": [
+      "Loup",
+      "Lozère",
+      "Légende",
+      "XVIIIe",
+      "Monstre"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "La Dame Blanche",
+    "forbidden": [
+      "Fantôme",
+      "Route",
+      "Auto-Stop",
+      "Légende",
+      "Apparition"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Hollandais Volant",
+    "forbidden": [
+      "Navire",
+      "Fantôme",
+      "Légende",
+      "Mer",
+      "Capitaine"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Père Fouettard",
+    "forbidden": [
+      "Saint Nicolas",
+      "Méchant",
+      "Enfants",
+      "Fouet",
+      "Noir"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Saint Nicolas",
+    "forbidden": [
+      "Décembre",
+      "Âne",
+      "Est",
+      "Enfants",
+      "Cadeaux"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "La Befana",
+    "forbidden": [
+      "Italie",
+      "Sorcière",
+      "Épiphanie",
+      "Balai",
+      "Cadeaux"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Les Rois Mages",
+    "forbidden": [
+      "Étoile",
+      "Galette",
+      "Myrrhe",
+      "Trois",
+      "Crèche"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Poisson d'Avril",
+    "forbidden": [
+      "Farce",
+      "Dos",
+      "Papier",
+      "Premier",
+      "Blague"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chandeleur",
+    "forbidden": [
+      "Crêpes",
+      "Février",
+      "Poêle",
+      "Pièce",
+      "Retourner"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Le Marchand de Sable",
+    "forbidden": [
+      "Dormir",
+      "Yeux",
+      "Nuit",
+      "Enfants",
+      "Sommeil"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cupidon",
+    "forbidden": [
+      "Flèche",
+      "Amour",
+      "Arc",
+      "Ailes",
+      "Saint-Valentin"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Midas",
+    "forbidden": [
+      "Or",
+      "Toucher",
+      "Roi",
+      "Oreilles d'Âne",
+      "Mythologie"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Orphée",
+    "forbidden": [
+      "Lyre",
+      "Enfers",
+      "Eurydice",
+      "Musique",
+      "Retourner"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Persée",
+    "forbidden": [
+      "Méduse",
+      "Tête",
+      "Bouclier",
+      "Héros",
+      "Andromède"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Thésée",
+    "forbidden": [
+      "Minotaure",
+      "Labyrinthe",
+      "Ariane",
+      "Fil",
+      "Athènes"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Fil d'Ariane",
+    "forbidden": [
+      "Labyrinthe",
+      "Thésée",
+      "Pelote",
+      "Minotaure",
+      "Sortir"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Talon d'Achille",
+    "forbidden": [
+      "Faiblesse",
+      "Point Faible",
+      "Héros",
+      "Pied",
+      "Troie"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Sleipnir",
+    "forbidden": [
+      "Cheval",
+      "Huit Pattes",
+      "Odin",
+      "Nordique",
+      "Rapide"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Kitsune",
+    "forbidden": [
+      "Renard",
+      "Japon",
+      "Queues",
+      "Esprit",
+      "Rusé"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Tengu",
+    "forbidden": [
+      "Japon",
+      "Nez",
+      "Montagne",
+      "Esprit",
+      "Ailes"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Baba Yaga",
+    "forbidden": [
+      "Sorcière",
+      "Russie",
+      "Maison",
+      "Pattes de Poulet",
+      "Forêt"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Dragon Chinois",
+    "forbidden": [
+      "Nouvel An",
+      "Danse",
+      "Chine",
+      "Serpent",
+      "Fête"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Farfadet",
+    "forbidden": [
+      "Lutin",
+      "Petit",
+      "Malicieux",
+      "Forêt",
+      "Bonnet"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Korrigan",
+    "forbidden": [
+      "Bretagne",
+      "Lutin",
+      "Landes",
+      "Danse",
+      "Nuit"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Quokka",
+    "forbidden": [
+      "Australie",
+      "Sourire",
+      "Marsupial",
+      "Petit",
+      "Île"
+    ],
+    "theme": "animaux",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Hachis Parmentier",
+    "forbidden": [
+      "Purée",
+      "Viande",
+      "Four",
+      "Pommes de Terre",
+      "Gratin"
+    ],
+    "theme": "alimentation",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Pain Perdu",
+    "forbidden": [
+      "Rassis",
+      "Œuf",
+      "Lait",
+      "Poêle",
+      "Sucre"
+    ],
+    "theme": "alimentation",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Champollion",
+    "forbidden": [
+      "Hiéroglyphes",
+      "Pierre de Rosette",
+      "Égypte",
+      "Déchiffrer",
+      "Figeac"
+    ],
+    "theme": "histoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pierre de Rosette",
+    "forbidden": [
+      "Hiéroglyphes",
+      "Champollion",
+      "Égypte",
+      "Déchiffrer",
+      "Musée"
+    ],
+    "theme": "histoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Lascaux",
+    "forbidden": [
+      "Grotte",
+      "Peintures",
+      "Préhistoire",
+      "Dordogne",
+      "Animaux"
+    ],
+    "theme": "histoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Homme de Néandertal",
+    "forbidden": [
+      "Préhistoire",
+      "Cousin",
+      "Disparu",
+      "Outils",
+      "Cro-Magnon"
+    ],
+    "theme": "histoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pont du Gard",
+    "forbidden": [
+      "Aqueduc",
+      "Romain",
+      "Nîmes",
+      "Arches",
+      "Gardon"
+    ],
+    "theme": "histoire",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Cache-Tampon",
+    "forbidden": [
+      "Objet",
+      "Cacher",
+      "Chaud",
+      "Froid",
+      "Chercher"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Le Facteur n'est pas Passé",
+    "forbidden": [
+      "Cercle",
+      "Mouchoir",
+      "Courir",
+      "Dos",
+      "Comptine"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Béret (jeu)",
+    "forbidden": [
+      "Équipes",
+      "Numéros",
+      "Foulard",
+      "Attraper",
+      "Cour"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Gendarmes et Voleurs",
+    "forbidden": [
+      "Courir",
+      "Attraper",
+      "Prison",
+      "Équipes",
+      "Cour"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Lancer de Fer à Cheval",
+    "forbidden": [
+      "Piquet",
+      "Viser",
+      "Fer",
+      "Lancer",
+      "Jardin"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Ballon Prisonnier",
+    "forbidden": [
+      "Ballon",
+      "Toucher",
+      "Camp",
+      "Équipes",
+      "Éliminé"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Jeu du Furet",
+    "forbidden": [
+      "Anneau",
+      "Ficelle",
+      "Cercle",
+      "Chanson",
+      "Deviner"
+    ],
+    "theme": "fun",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Pigeon Vole",
+    "forbidden": [
+      "Doigt",
+      "Lever",
+      "Voler",
+      "Piège",
+      "Animal"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ricochet",
+    "forbidden": [
+      "Galet",
+      "Eau",
+      "Rebondir",
+      "Lancer",
+      "Lac"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cocotte en Papier",
+    "forbidden": [
+      "Pliage",
+      "Doigts",
+      "Couleurs",
+      "Questions",
+      "Ouvrir"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Avion en Papier",
+    "forbidden": [
+      "Plier",
+      "Lancer",
+      "Voler",
+      "Feuille",
+      "Classe"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Château de Sable",
+    "forbidden": [
+      "Plage",
+      "Seau",
+      "Pelle",
+      "Tours",
+      "Marée"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Bonhomme de Neige",
+    "forbidden": [
+      "Carotte",
+      "Hiver",
+      "Boules",
+      "Écharpe",
+      "Fondre"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Cabane",
+    "forbidden": [
+      "Construire",
+      "Branches",
+      "Bois",
+      "Enfants",
+      "Secret"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Chasse aux Papillons",
+    "forbidden": [
+      "Filet",
+      "Prairie",
+      "Attraper",
+      "Ailes",
+      "Été"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Ombres Chinoises",
+    "forbidden": [
+      "Mains",
+      "Lampe",
+      "Mur",
+      "Silhouette",
+      "Animaux"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Kermesse de l'École",
+    "forbidden": [
+      "Stands",
+      "Lots",
+      "Fête",
+      "Parents",
+      "Juin"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Concours de Déguisement",
+    "forbidden": [
+      "Costume",
+      "Jury",
+      "Fête",
+      "Prix",
+      "Masque"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pêche aux Canards",
+    "forbidden": [
+      "Fête Foraine",
+      "Ligne",
+      "Plastique",
+      "Lot",
+      "Bassin"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Barbe à Papa",
+    "forbidden": [
+      "Sucre",
+      "Rose",
+      "Fête Foraine",
+      "Bâton",
+      "Nuage"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Manège",
+    "forbidden": [
+      "Chevaux de Bois",
+      "Tourner",
+      "Fête Foraine",
+      "Pompon",
+      "Enfants"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Auto-Tamponneuse",
+    "forbidden": [
+      "Fête Foraine",
+      "Cogner",
+      "Piste",
+      "Volant",
+      "Électrique"
+    ],
+    "theme": "fun",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Train Fantôme",
+    "forbidden": [
+      "Fête Foraine",
+      "Peur",
+      "Wagon",
+      "Noir",
+      "Squelettes"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Palais des Glaces",
+    "forbidden": [
+      "Miroirs",
+      "Labyrinthe",
+      "Reflets",
+      "Fête Foraine",
+      "Perdu"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Chamboule-Tout",
+    "forbidden": [
+      "Boîtes",
+      "Balle",
+      "Renverser",
+      "Stand",
+      "Lot"
+    ],
+    "theme": "fun",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Marionnettiste de Rue",
+    "forbidden": [
+      "Fils",
+      "Pantin",
+      "Spectacle",
+      "Trottoir",
+      "Poupée"
+    ],
+    "theme": "métiers",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Tailleur de Pierre",
+    "forbidden": [
+      "Ciseau",
+      "Cathédrale",
+      "Bloc",
+      "Maillet",
+      "Compagnon"
+    ],
+    "theme": "métiers",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Maréchal-Ferrant",
+    "forbidden": [
+      "Fer",
+      "Cheval",
+      "Sabot",
+      "Enclume",
+      "Forge"
+    ],
+    "theme": "métiers",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tonnelier",
+    "forbidden": [
+      "Tonneau",
+      "Chêne",
+      "Vin",
+      "Cercles",
+      "Douelles"
+    ],
+    "theme": "métiers",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Sabotier",
+    "forbidden": [
+      "Bois",
+      "Chaussures",
+      "Creuser",
+      "Ancien",
+      "Artisan"
+    ],
+    "theme": "métiers",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Allumeur de Réverbères",
+    "forbidden": [
+      "Lampe",
+      "Rue",
+      "Soir",
+      "Ancien",
+      "Perche"
+    ],
+    "theme": "métiers",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Garde Forestier",
+    "forbidden": [
+      "Forêt",
+      "Arbres",
+      "Surveiller",
+      "Animaux",
+      "Uniforme"
+    ],
+    "theme": "métiers",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Gardien de Phare",
+    "forbidden": [
+      "Lumière",
+      "Côte",
+      "Tour",
+      "Bateaux",
+      "Solitude"
+    ],
+    "theme": "métiers",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Montreur d'Ours",
+    "forbidden": [
+      "Ancien",
+      "Foire",
+      "Danse",
+      "Animal",
+      "Chaîne"
+    ],
+    "theme": "métiers",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Crieur Public",
+    "forbidden": [
+      "Annonce",
+      "Place",
+      "Voix",
+      "Tambour",
+      "Village"
+    ],
+    "theme": "métiers",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Feu Follet",
+    "forbidden": [
+      "Marais",
+      "Lumière",
+      "Nuit",
+      "Légende",
+      "Flamme"
+    ],
+    "theme": "nature",
+    "difficulty": "hard"
+  },
+  {
+    "word": "Rosée du Matin",
+    "forbidden": [
+      "Gouttes",
+      "Herbe",
+      "Aube",
+      "Fraîche",
+      "Eau"
+    ],
+    "theme": "nature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Nid d'Oiseau",
+    "forbidden": [
+      "Brindilles",
+      "Œufs",
+      "Arbre",
+      "Couver",
+      "Branche"
+    ],
+    "theme": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Terrier de Lapin",
+    "forbidden": [
+      "Trou",
+      "Terre",
+      "Creuser",
+      "Garenne",
+      "Cacher"
+    ],
+    "theme": "nature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Tronc Creux",
+    "forbidden": [
+      "Arbre",
+      "Vide",
+      "Abri",
+      "Hibou",
+      "Bois"
+    ],
+    "theme": "nature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Champignon Vénéneux",
+    "forbidden": [
+      "Forêt",
+      "Toxique",
+      "Danger",
+      "Cueillir",
+      "Chapeau"
+    ],
+    "theme": "nature",
+    "difficulty": "medium"
+  },
+  {
+    "word": "Pomme de Pin",
+    "forbidden": [
+      "Conifère",
+      "Écailles",
+      "Graines",
+      "Forêt",
+      "Sapin"
+    ],
+    "theme": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Feuille Morte",
+    "forbidden": [
+      "Automne",
+      "Tomber",
+      "Marron",
+      "Arbre",
+      "Ramasser"
+    ],
+    "theme": "nature",
+    "difficulty": "easy"
+  },
+  {
+    "word": "Gland",
+    "forbidden": [
+      "Chêne",
+      "Écureuil",
+      "Tomber",
+      "Fruit",
+      "Cupule"
+    ],
+    "theme": "nature",
+    "difficulty": "easy"
+  }
+]

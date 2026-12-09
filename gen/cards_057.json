@@ -16,7 +16,7 @@
 {"word":"Otarie","forbidden":["Nageoires","Mer","Cirque","Équilibre","Californie"],"theme":"animaux","difficulty":"medium"},
 {"word":"Éléphant de Mer","forbidden":["Grand","Phoque","Trompe","Nez","Tonnant"],"theme":"animaux","difficulty":"hard"},
 {"word":"Méduse","forbidden":["Transparente","Tentacules","Mer","Flotter","Urticantes"],"theme":"animaux","difficulty":"easy"},
-{"word":"Anémone de Mer","forbidden":["Tentacules","Corail","Colorée","Fixée","Nemo"],"theme":"animaux","difficulty":"medium"},
+{"word":"Anémone de Mer","forbidden":["Tentacules","Corail","Colorée","Fixée","Animal"],"theme":"animaux","difficulty":"medium"},
 {"word":"Pieuvre","forbidden":["Tentacules","Huit","Encre","Mer","Intelligente"],"theme":"animaux","difficulty":"easy"},
 {"word":"Nautile","forbidden":["Coquille","Spirale","Profond","Mer","Fossile"],"theme":"animaux","difficulty":"hard"},
 {"word":"Seiche","forbidden":["Encre","Mer","Camoufler","Mollus","Tentacules"],"theme":"animaux","difficulty":"medium"},

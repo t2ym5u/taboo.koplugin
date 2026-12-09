@@ -34,7 +34,7 @@
 {"word":"Eddy Merckx","forbidden":["Belge","Cycliste","Cinq Tours","Cannibale","Vélo"],"theme":"sports","difficulty":"medium"},
 {"word":"Tour de France (course)","forbidden":["Juillet","Étapes","Maillot Jaune","Paris","Cols"],"theme":"sports","difficulty":"easy"},
 {"word":"Formule 1","forbidden":["Voiture","Circuit","Pilote","Vitesse","McLaren"],"theme":"sports","difficulty":"easy"},
-{"word":"Michael Schumacher","forbidden":["F1","Sept","Champions","Ferrari","Allemand"],"theme":"sports","difficulty":"easy"},
+{"word":"Michael Schumacher","forbidden":["F1","Sept","Champions","Pilote","Allemand"],"theme":"sports","difficulty":"easy"},
 {"word":"Ayrton Senna","forbidden":["F1","Brésil","Legendaire","Monaco","Mort"],"theme":"sports","difficulty":"easy"},
 {"word":"Boxe","forbidden":["Gants","Ring","KO","Uppercut","Rounds"],"theme":"sports","difficulty":"easy"},
 {"word":"Judo","forbidden":["Japon","Tatami","Ippon","Ceinture","Noire"],"theme":"sports","difficulty":"easy"},

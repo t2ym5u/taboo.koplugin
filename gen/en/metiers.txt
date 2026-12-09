@@ -28,7 +28,7 @@ Soldier|Army|War|Uniform|Gun|Fight|easy
 Sailor|Ship|Sea|Navy|Boat|Captain|easy
 Fisherman|Hook|Boat|Net|Rod|Sea|medium
 Gardener|Plants|Flowers|Lawn|Weeds|Spade|medium
-Cleaner|Vacuum|Mop|Office|Dust|Hoover|medium
+Cleaner|Vacuum|Mop|Office|Dust|Bucket|medium
 Taxi driver|Cab|Car|Fare|Passenger|Meter|easy
 Bus driver|Passengers|Route|Ticket|Stop|Wheel|medium
 Truck driver|Lorry|Road|Deliver|Long distance|Motorway|medium
@@ -79,7 +79,7 @@ Tailor|Suit|Sew|Measure|Clothes|Fit|hard
 Jeweller|Rings|Gold|Diamonds|Necklace|Shop|medium
 Watchmaker|Clocks|Repair|Tiny|Gears|Time|hard
 Locksmith|Keys|Burglar|Door|Locked out|Pick|hard
-Chimney sweep|Soot|Brush|Roof|Mary Poppins|Black|hard
+Chimney sweep|Soot|Brush|Roof|Victorian|Black|hard
 Window cleaner|Glass|Ladder|Squeegee|Bucket|Wash|medium
 Pizza delivery|Scooter|Door|Hot|Order|Box|medium
 Courier|Package|Deliver|Parcel|Van|Fast|hard
@@ -92,10 +92,10 @@ Model|Catwalk|Fashion|Photos|Pose|Tall|easy
 Fashion designer|Clothes|Fabric|Catwalk|Collection|Sew|medium
 Makeup artist|Face|Brushes|Lipstick|Film|Beauty|medium
 DJ|Music|Party|Turntables|Club|Records|easy
-Archaeologist|Dig|Ancient|Bones|Ruins|Indiana Jones|hard
+Archaeologist|Dig|Ancient|Bones|Ruins|Museum|hard
 Astronomer|Stars|Telescope|Planets|Space|Night|medium
 Air traffic controller|Planes|Tower|Runway|Radar|Landing|hard
 Undertaker|Funeral|Coffin|Dead|Burial|Cemetery|hard
-Puppeteer|Strings|Puppets|Show|Hands|Muppets|hard
+Puppeteer|Strings|Puppets|Show|Hands|Marionette|hard
 Ventriloquist|Dummy|Voice|Lips|Puppet|Talk|hard
 Town crier|Bell|Shout|Announce|Hear ye|Medieval|hard

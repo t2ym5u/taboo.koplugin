@@ -28,7 +28,6 @@
 {"word":"Potager","forbidden":["Légumes","Jardin","Cultiver","Carré","Arroser"],"theme":"maison","difficulty":"easy"},
 {"word":"Verger","forbidden":["Arbres","Fruitiers","Pommes","Jardin","Récolte"],"theme":"maison","difficulty":"medium"},
 {"word":"Piscine Hors-Sol","forbidden":["Jardin","Été","Gonflable","Monter","Eau"],"theme":"maison","difficulty":"easy"},
-{"word":"Jacuzzi","forbidden":["Bulles","Eau","Chaude","Détente","Bain"],"theme":"maison","difficulty":"easy"},
 {"word":"Hammam","forbidden":["Vapeur","Chaud","Relaxer","Oriental","Exfoliant"],"theme":"maison","difficulty":"medium"},
 {"word":"Sauna","forbidden":["Finlandais","Chaud","Sec","Transpirer","Bois"],"theme":"maison","difficulty":"easy"},
 {"word":"Cave à Vin","forbidden":["Vin","Stocker","Température","Humidité","Bouteilles"],"theme":"maison","difficulty":"medium"},
