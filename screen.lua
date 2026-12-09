@@ -285,7 +285,7 @@ function TabooScreen:_tryLoadLua(path)
     local data = loadDataFile(path)
     if type(data) ~= "table" then return nil end
     -- Verify it is a theme-keyed dict (not a flat array)
-    for k, v in pairs(data) do
+    for k, v in pairs(data) do -- luacheck: ignore 512 (looks at one entry)
         if type(k) ~= "string" or type(v) ~= "table" then return nil end
         break
     end
