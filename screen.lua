@@ -18,12 +18,14 @@ local TextWidget      = require("ui/widget/textwidget")
 local UIManager       = require("ui/uimanager")
 local VerticalGroup   = require("ui/widget/verticalgroup")
 local VerticalSpan    = require("ui/widget/verticalspan")
+local Widget          = require("ui/widget/widget")
 local _               = require("i18n")
 local T               = require("ffi/util").template
 
 local MenuHelper  = require("menu_helper")
 local TabooHistory = require("taboo_history")
 local ScreenBase  = require("screen_base")
+local Timer       = require("timer")
 
 local DeviceScreen = Device.screen
 
@@ -56,6 +58,57 @@ end
 -- A paragraph wrapped to `width`, centred.
 local function wrapText(text, face, width)
     return TextBoxWidget:new{ text = text, face = face, width = width, alignment = "center" }
+end
+
+-- ---------------------------------------------------------------------------
+-- TimerBox -- the countdown text, centred in a box of fixed width that
+-- remembers where it was painted: a tick repaints and refreshes this box
+-- alone (ScreenBase:repaintPart), not the whole screen.
+-- ---------------------------------------------------------------------------
+
+local TimerBox = Widget:extend{ width = nil, text_widget = nil }
+
+function TimerBox:getSize()
+    return Geom:new{ w = self.width, h = self.text_widget:getSize().h }
+end
+
+function TimerBox:setText(text)
+    self.text_widget:setText(text)
+end
+
+function TimerBox:paintTo(bb, x, y)
+    local sz = self.text_widget:getSize()
+    self.dimen = Geom:new{ x = x, y = y, w = self.width, h = sz.h }
+    self.text_widget:paintTo(bb, x + math.floor((self.width - sz.w) / 2), y)
+end
+
+function TimerBox:free()
+    self.text_widget:free()
+end
+
+-- ---------------------------------------------------------------------------
+-- Custom decks: a deck file in KOReader's folder is run with nothing in
+-- reach (no os, io, require...), so it can only return data. Precompiled
+-- files are refused. Lua 5.1/LuaJIT: setfenv; Lua 5.2+ (the specs): the
+-- env argument of loadfile.
+-- ---------------------------------------------------------------------------
+
+local function loadDataFile(path)
+    local f = io.open(path, "rb")
+    if not f then return nil end
+    local head = f:read(1)
+    f:close()
+    if head == "\27" then return nil end
+    local chunk
+    if setfenv then
+        chunk = loadfile(path)
+        if chunk then setfenv(chunk, {}) end
+    else
+        chunk = loadfile(path, "t", {})
+    end
+    if not chunk then return nil end
+    local ok, data = pcall(chunk)
+    if ok then return data end
 end
 
 local DEFAULT_DURATION = 60
@@ -229,13 +282,8 @@ end
 -- ---------------------------------------------------------------------------
 
 function TabooScreen:_tryLoadLua(path)
-    local f = io.open(path, "r")
-    if not f then return nil end
-    f:close()
-    local chunk, err = loadfile(path)
-    if not chunk then return nil end
-    local ok, data = pcall(chunk)
-    if not ok or type(data) ~= "table" then return nil end
+    local data = loadDataFile(path)
+    if type(data) ~= "table" then return nil end
     -- Verify it is a theme-keyed dict (not a flat array)
     for k, v in pairs(data) do
         if type(k) ~= "string" or type(v) ~= "table" then return nil end
@@ -389,33 +437,56 @@ end
 -- Timer
 -- ---------------------------------------------------------------------------
 
-function TabooScreen:_startCountdown()
-    self._tick_gen = (self._tick_gen or 0) + 1
+-- The time left is read from a game-common Timer at each tick, not counted
+-- down one tick at a time: a slow repaint no longer lengthens the round, and
+-- the Timer stops while the reader sleeps (ScreenBase:onSuspend).
+function TabooScreen:_startCountdown(seconds)
+    self:_stopCountdown()
+    self.time_remaining = seconds
+    self._clock_total   = seconds
+    self._clock         = Timer:new()
+    self._clock:start()
     local gen = self._tick_gen
     self:schedule(1, function() self:_onTick(gen) end)
 end
 
 function TabooScreen:_stopCountdown()
     self._tick_gen = (self._tick_gen or 0) + 1
+    if self._clock then
+        self.time_remaining = self:_secondsLeft()
+        self._clock:stop()
+        self._clock = nil
+    end
 end
 
+-- Whole seconds left in the round.
+function TabooScreen:_secondsLeft()
+    if not self._clock then return self.time_remaining end
+    return math.max(0, self._clock_total - math.floor(self._clock:getElapsed()))
+end
+
+-- Once a second: only the timer box is repainted, and only when its text
+-- changes. The end of the round rebuilds the screen.
 function TabooScreen:_onTick(gen)
     if gen ~= self._tick_gen then return end
-    self.time_remaining = math.max(0, self.time_remaining - 1)
-    if self.timer_widget then
-        self.timer_widget:setText(self:_timerText())
-        UIManager:setDirty(self, function() return "fast", self.dimen end)
-    end
-    if self.time_remaining <= 0 then
+    local left = self:_secondsLeft()
+    local changed = left ~= self.time_remaining
+    self.time_remaining = left
+    if left <= 0 then
         self:_onTimerEnd()
-    else
-        self:schedule(1, function() self:_onTick(gen) end)
+        return
     end
+    if changed and self.timer_widget then
+        self.timer_widget:setText(self:_timerText())
+        self:repaintPart(self.timer_widget)
+    end
+    self:schedule(1, function() self:_onTick(gen) end)
 end
 
 function TabooScreen:_timerText()
-    local m = math.floor(self.time_remaining / 60)
-    local s = self.time_remaining % 60
+    local left = self:_secondsLeft()
+    local m = math.floor(left / 60)
+    local s = left % 60
     return string.format("%d:%02d", m, s)
 end
 
@@ -445,13 +516,12 @@ function TabooScreen:onStartRound()
         })
         return
     end
-    self.time_remaining = self.duration
     self.round_correct  = 0
     self.round_buzzed   = 0
     self.phase          = "playing"
+    self:_startCountdown(self.duration)
     self:buildLayout()
     UIManager:setDirty(self, function() return "ui", self.dimen end)
-    self:_startCountdown()
 end
 
 function TabooScreen:onCorrect()
@@ -756,9 +826,12 @@ function TabooScreen:_buildPlayLayout()
     local short  = math.min(bw, bh)
     local vs     = Size.span.vertical_large
 
-    self.timer_widget = TextWidget:new{
-        text = self:_timerText(),
-        face = pxFace(short * 0.12),
+    self.timer_widget = TimerBox:new{
+        width       = bw,
+        text_widget = TextWidget:new{
+            text = self:_timerText(),
+            face = pxFace(short * 0.12),
+        },
     }
 
     local frame_pad = Size.padding.large

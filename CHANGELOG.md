@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.8.11] - 2026-12-09
+
+### Fixed
+- The countdown refreshes only its own box each second instead of the whole
+  screen: less ghosting and less work on the reader.
+- The countdown reads the clock instead of counting ticks: a slow repaint no
+  longer makes the round longer, and the time the reader sleeps no longer
+  counts.
+- A custom deck (`taboo_cards_<lang>.lua` in KOReader's folder) now runs
+  with nothing in reach: it can only return cards, not touch files or run
+  other code. A precompiled deck is refused.
+
+### Changed
+- Picks up game-common 1.23.0: timers and play time stop while the reader
+  sleeps, and a saved game that can no longer be read offers to start a new
+  one instead of keeping the game from opening.
+
+
 ## [1.8.10] - 2026-12-09
 
 ### Changed
